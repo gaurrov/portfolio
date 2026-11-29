@@ -12,10 +12,10 @@ window.PORTFOLIO_DATA = {
    "Hard": 54
   },
   "totals": {
-   "All": 4124,
-   "Easy": 978,
-   "Medium": 2152,
-   "Hard": 994
+   "All": 4128,
+   "Easy": 979,
+   "Medium": 2154,
+   "Hard": 995
   },
   "streak": 230,
   "activeDays": 304,
@@ -1161,7 +1161,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-21": 0,
    "2026-11-28": 0
   },
-  "pullRequestsRecent": 1,
+  "pullRequestsRecent": 0,
   "activity": [
    {
     "text": "Pushed to gaurrov/portfolio",
