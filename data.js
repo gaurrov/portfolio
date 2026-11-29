@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 93169,
   "solved": {
-   "All": 725,
+   "All": 726,
    "Easy": 353,
    "Medium": 318,
-   "Hard": 54
+   "Hard": 55
   },
   "totals": {
    "All": 4128,
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2154,
    "Hard": 995
   },
-  "streak": 230,
-  "activeDays": 304,
-  "submissionsLastYear": 1117,
+  "streak": 231,
+  "activeDays": 305,
+  "submissionsLastYear": 1118,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -315,6 +315,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-26": 1,
    "2026-11-27": 1,
    "2026-11-28": 1,
+   "2026-11-29": 1,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -385,7 +386,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 629
+    "count": 630
    },
    {
     "name": "Python",
@@ -435,11 +436,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Nov LeetCoding Challenge",
-    "progress": 93,
+    "progress": 96,
     "icon": "assets/lc-badges/dcc-2026-11.png"
    }
   ],
   "recent": [
+   {
+    "title": "Process Restricted Friend Requests",
+    "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
+    "date": "2026-11-29",
+    "lang": "java"
+   },
    {
     "title": "Maximum Number of Items From Sale II",
     "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
@@ -503,12 +510,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Number of Islands",
     "url": "https://leetcode.com/problems/number-of-islands/",
-    "date": "2026-11-18",
-    "lang": "java"
-   },
-   {
-    "title": "Minimum Number of Changes to Make Binary String Beautiful",
-    "url": "https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/",
     "date": "2026-11-18",
     "lang": "java"
    }
