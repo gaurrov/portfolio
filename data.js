@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 92899,
   "solved": {
-   "All": 726,
+   "All": 727,
    "Easy": 353,
-   "Medium": 318,
+   "Medium": 319,
    "Hard": 55
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2154,
    "Hard": 995
   },
-  "streak": 231,
-  "activeDays": 305,
-  "submissionsLastYear": 1118,
+  "streak": 232,
+  "activeDays": 306,
+  "submissionsLastYear": 1119,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -316,6 +316,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-27": 1,
    "2026-11-28": 1,
    "2026-11-29": 1,
+   "2026-11-30": 1,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -386,7 +387,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 630
+    "count": 631
    },
    {
     "name": "Python",
@@ -402,6 +403,11 @@ window.PORTFOLIO_DATA = {
    }
   ],
   "badges": [
+   {
+    "name": "Nov LeetCoding Challenge",
+    "date": "2026-11-30",
+    "icon": "assets/lc-badges/dcc-2026-11.png"
+   },
    {
     "name": "Oct LeetCoding Challenge",
     "date": "2026-10-31",
@@ -436,11 +442,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Nov LeetCoding Challenge",
-    "progress": 96,
+    "progress": 100,
     "icon": "assets/lc-badges/dcc-2026-11.png"
    }
   ],
   "recent": [
+   {
+    "title": "Apply Discount Every n Orders",
+    "url": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+    "date": "2026-11-30",
+    "lang": "java"
+   },
    {
     "title": "Process Restricted Friend Requests",
     "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
@@ -505,12 +517,6 @@ window.PORTFOLIO_DATA = {
     "title": "Minimum Score by Changing Two Elements",
     "url": "https://leetcode.com/problems/minimum-score-by-changing-two-elements/",
     "date": "2026-11-19",
-    "lang": "java"
-   },
-   {
-    "title": "Number of Islands",
-    "url": "https://leetcode.com/problems/number-of-islands/",
-    "date": "2026-11-18",
     "lang": "java"
    }
   ]
