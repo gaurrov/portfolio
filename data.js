@@ -1244,13 +1244,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://github.com/gaurrov/portfolio"
    },
    {
-    "text": "Starred multica-ai/andrej-karpathy-skills",
-    "kind": "star",
-    "date": "2026-10-31",
-    "times": 1,
-    "url": "https://github.com/multica-ai/andrej-karpathy-skills"
-   },
-   {
     "text": "Pushed to gaurrov/unvibecode",
     "kind": "push",
     "date": "2026-10-30",
