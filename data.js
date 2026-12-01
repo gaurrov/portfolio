@@ -7,14 +7,14 @@ window.PORTFOLIO_DATA = {
   "ranking": 92665,
   "solved": {
    "All": 728,
-   "Easy": 353,
-   "Medium": 320,
+   "Easy": 352,
+   "Medium": 321,
    "Hard": 55
   },
   "totals": {
    "All": 4129,
-   "Easy": 979,
-   "Medium": 2154,
+   "Easy": 978,
+   "Medium": 2155,
    "Hard": 996
   },
   "streak": 233,
