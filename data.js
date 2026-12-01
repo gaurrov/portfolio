@@ -1244,13 +1244,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://github.com/gaurrov/portfolio"
    },
    {
-    "text": "Pushed to gaurrov/unvibecode",
-    "kind": "push",
-    "date": "2026-10-30",
-    "times": 1,
-    "url": "https://github.com/gaurrov/unvibecode"
-   },
-   {
     "text": "Pushed to gaurrov/meshery",
     "kind": "push",
     "date": "2026-10-30",
