@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 92665,
   "solved": {
-   "All": 727,
+   "All": 728,
    "Easy": 353,
-   "Medium": 319,
+   "Medium": 320,
    "Hard": 55
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2154,
    "Hard": 996
   },
-  "streak": 232,
-  "activeDays": 306,
-  "submissionsLastYear": 1119,
+  "streak": 233,
+  "activeDays": 307,
+  "submissionsLastYear": 1120,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -317,6 +317,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-28": 1,
    "2026-11-29": 1,
    "2026-11-30": 1,
+   "2026-12-01": 1,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -387,7 +388,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 631
+    "count": 632
    },
    {
     "name": "Python",
@@ -403,6 +404,11 @@ window.PORTFOLIO_DATA = {
    }
   ],
   "badges": [
+   {
+    "name": "365 Days Badge",
+    "date": "2026-12-01",
+    "icon": "assets/lc-badges/lg365.png"
+   },
    {
     "name": "Nov LeetCoding Challenge",
     "date": "2026-11-30",
@@ -439,8 +445,20 @@ window.PORTFOLIO_DATA = {
     "icon": "assets/lc-badges/lg2550.png"
    }
   ],
-  "upcomingBadges": [],
+  "upcomingBadges": [
+   {
+    "name": "Dec LeetCoding Challenge",
+    "progress": 3,
+    "icon": "assets/lc-badges/dcc-2026-12.png"
+   }
+  ],
   "recent": [
+   {
+    "title": "Ugly Number III",
+    "url": "https://leetcode.com/problems/ugly-number-iii/",
+    "date": "2026-12-01",
+    "lang": "java"
+   },
    {
     "title": "Apply Discount Every n Orders",
     "url": "https://leetcode.com/problems/apply-discount-every-n-orders/",
@@ -505,12 +523,6 @@ window.PORTFOLIO_DATA = {
     "title": "Maximize Consecutive Elements in an Array After Modification",
     "url": "https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/",
     "date": "2026-11-20",
-    "lang": "java"
-   },
-   {
-    "title": "Minimum Score by Changing Two Elements",
-    "url": "https://leetcode.com/problems/minimum-score-by-changing-two-elements/",
-    "date": "2026-11-19",
     "lang": "java"
    }
   ]
