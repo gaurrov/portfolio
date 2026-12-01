@@ -12,10 +12,10 @@ window.PORTFOLIO_DATA = {
    "Hard": 55
   },
   "totals": {
-   "All": 4128,
+   "All": 4129,
    "Easy": 979,
    "Medium": 2154,
-   "Hard": 995
+   "Hard": 996
   },
   "streak": 232,
   "activeDays": 306,
@@ -1242,13 +1242,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-11-01",
     "times": 3,
     "url": "https://github.com/gaurrov/portfolio"
-   },
-   {
-    "text": "Pushed to gaurrov/meshery",
-    "kind": "push",
-    "date": "2026-10-30",
-    "times": 1,
-    "url": "https://github.com/gaurrov/meshery"
    }
   ],
   "recentRepos": [
