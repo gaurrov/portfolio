@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 92665,
   "solved": {
-   "All": 728,
+   "All": 729,
    "Easy": 352,
-   "Medium": 321,
+   "Medium": 322,
    "Hard": 55
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2155,
    "Hard": 996
   },
-  "streak": 233,
-  "activeDays": 307,
-  "submissionsLastYear": 1120,
+  "streak": 234,
+  "activeDays": 308,
+  "submissionsLastYear": 1121,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -318,6 +318,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-29": 1,
    "2026-11-30": 1,
    "2026-12-01": 1,
+   "2026-12-02": 1,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -388,7 +389,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 632
+    "count": 633
    },
    {
     "name": "Python",
@@ -448,11 +449,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 3,
+    "progress": 6,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Smallest String With Swaps",
+    "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
+    "date": "2026-12-02",
+    "lang": "java"
+   },
    {
     "title": "Ugly Number III",
     "url": "https://leetcode.com/problems/ugly-number-iii/",
@@ -517,12 +524,6 @@ window.PORTFOLIO_DATA = {
     "title": "Find Subtree Sizes After Changes",
     "url": "https://leetcode.com/problems/find-subtree-sizes-after-changes/",
     "date": "2026-11-21",
-    "lang": "java"
-   },
-   {
-    "title": "Maximize Consecutive Elements in an Array After Modification",
-    "url": "https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/",
-    "date": "2026-11-20",
     "lang": "java"
    }
   ]
