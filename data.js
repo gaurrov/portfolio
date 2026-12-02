@@ -1222,20 +1222,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://github.com/gaurrov/portfolio"
    },
    {
-    "text": "Forked liquidslr/leetcode-company-wise-problems",
-    "kind": "fork",
-    "date": "2026-11-01",
-    "times": 1,
-    "url": "https://github.com/liquidslr/leetcode-company-wise-problems"
-   },
-   {
-    "text": "Starred liquidslr/leetcode-company-wise-problems",
-    "kind": "star",
-    "date": "2026-11-01",
-    "times": 1,
-    "url": "https://github.com/liquidslr/leetcode-company-wise-problems"
-   },
-   {
     "text": "Pushed to gaurrov/Truxify",
     "kind": "push",
     "date": "2026-11-01",
