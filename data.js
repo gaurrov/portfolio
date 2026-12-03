@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 92046,
   "solved": {
-   "All": 729,
+   "All": 730,
    "Easy": 352,
    "Medium": 322,
-   "Hard": 55
+   "Hard": 56
   },
   "totals": {
    "All": 4129,
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2155,
    "Hard": 996
   },
-  "streak": 234,
-  "activeDays": 308,
-  "submissionsLastYear": 1121,
+  "streak": 235,
+  "activeDays": 309,
+  "submissionsLastYear": 1122,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -319,6 +319,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-30": 1,
    "2026-12-01": 1,
    "2026-12-02": 1,
+   "2026-12-03": 1,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -389,7 +390,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 633
+    "count": 634
    },
    {
     "name": "Python",
@@ -449,11 +450,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 6,
+    "progress": 9,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+    "date": "2026-12-03",
+    "lang": "java"
+   },
    {
     "title": "Smallest String With Swaps",
     "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
@@ -518,12 +525,6 @@ window.PORTFOLIO_DATA = {
     "title": "Check if All A's Appears Before All B's",
     "url": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/",
     "date": "2026-11-22",
-    "lang": "java"
-   },
-   {
-    "title": "Find Subtree Sizes After Changes",
-    "url": "https://leetcode.com/problems/find-subtree-sizes-after-changes/",
-    "date": "2026-11-21",
     "lang": "java"
    }
   ]
