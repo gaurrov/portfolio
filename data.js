@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 236,
   "activeDays": 310,
-  "submissionsLastYear": 1123,
+  "submissionsLastYear": 1124,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -320,7 +320,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-01": 1,
    "2026-12-02": 1,
    "2026-12-03": 1,
-   "2026-12-04": 1,
+   "2026-12-04": 2,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -408,6 +408,11 @@ window.PORTFOLIO_DATA = {
   ],
   "badges": [
    {
+    "name": "Annual Badge 2026",
+    "date": "2026-12-04",
+    "icon": "assets/lc-badges/2026_1080_1080.png"
+   },
+   {
     "name": "365 Days Badge",
     "date": "2026-12-01",
     "icon": "assets/lc-badges/lg365.png"
@@ -456,6 +461,12 @@ window.PORTFOLIO_DATA = {
    }
   ],
   "recent": [
+   {
+    "title": "Delete Node in a Linked List",
+    "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+    "date": "2026-12-04",
+    "lang": "java"
+   },
    {
     "title": "First Matching Character From Both Ends",
     "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
@@ -520,12 +531,6 @@ window.PORTFOLIO_DATA = {
     "title": "Maximum Subarray With Equal Products",
     "url": "https://leetcode.com/problems/maximum-subarray-with-equal-products/",
     "date": "2026-11-24",
-    "lang": "java"
-   },
-   {
-    "title": "Product of the Last K Numbers",
-    "url": "https://leetcode.com/problems/product-of-the-last-k-numbers/",
-    "date": "2026-11-23",
     "lang": "java"
    }
   ]
