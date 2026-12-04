@@ -1224,13 +1224,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-11-09",
     "times": 1,
     "url": "https://github.com/gaurrov/portfolio"
-   },
-   {
-    "text": "Pushed to gaurrov/portfolio",
-    "kind": "push",
-    "date": "2026-11-01",
-    "times": 1,
-    "url": "https://github.com/gaurrov/portfolio"
    }
   ],
   "recentRepos": [
