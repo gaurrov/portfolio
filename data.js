@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2155,
    "Hard": 996
   },
-  "streak": 235,
-  "activeDays": 309,
-  "submissionsLastYear": 1122,
+  "streak": 236,
+  "activeDays": 310,
+  "submissionsLastYear": 1123,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -320,6 +320,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-01": 1,
    "2026-12-02": 1,
    "2026-12-03": 1,
+   "2026-12-04": 1,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -450,11 +451,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 9,
+    "progress": 12,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "First Matching Character From Both Ends",
+    "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+    "date": "2026-12-04",
+    "lang": "java"
+   },
    {
     "title": "Sort Items by Groups Respecting Dependencies",
     "url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
@@ -519,12 +526,6 @@ window.PORTFOLIO_DATA = {
     "title": "Product of the Last K Numbers",
     "url": "https://leetcode.com/problems/product-of-the-last-k-numbers/",
     "date": "2026-11-23",
-    "lang": "java"
-   },
-   {
-    "title": "Check if All A's Appears Before All B's",
-    "url": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/",
-    "date": "2026-11-22",
     "lang": "java"
    }
   ]
