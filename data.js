@@ -4,7 +4,7 @@ window.PORTFOLIO_DATA = {
  "leetcode": {
   "handle": "Gaurrov",
   "url": "https://leetcode.com/u/Gaurrov/",
-  "ranking": 91790,
+  "ranking": 91505,
   "solved": {
    "All": 731,
    "Easy": 352,
