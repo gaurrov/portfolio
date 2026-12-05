@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 91790,
   "solved": {
-   "All": 730,
+   "All": 731,
    "Easy": 352,
-   "Medium": 322,
+   "Medium": 323,
    "Hard": 56
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2155,
    "Hard": 996
   },
-  "streak": 236,
-  "activeDays": 310,
-  "submissionsLastYear": 1124,
+  "streak": 237,
+  "activeDays": 311,
+  "submissionsLastYear": 1126,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -321,6 +321,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-02": 1,
    "2026-12-03": 1,
    "2026-12-04": 2,
+   "2026-12-05": 2,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -391,7 +392,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 634
+    "count": 635
    },
    {
     "name": "Python",
@@ -456,11 +457,23 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 12,
+    "progress": 16,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Climbing Stairs",
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "date": "2026-12-05",
+    "lang": "java"
+   },
+   {
+    "title": "Resulting String After Adjacent Removals",
+    "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+    "date": "2026-12-05",
+    "lang": "java"
+   },
    {
     "title": "Delete Node in a Linked List",
     "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
@@ -519,18 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "Stone Removal Game",
     "url": "https://leetcode.com/problems/stone-removal-game/",
     "date": "2026-11-26",
-    "lang": "java"
-   },
-   {
-    "title": "Smallest Unique Subarray",
-    "url": "https://leetcode.com/problems/smallest-unique-subarray/",
-    "date": "2026-11-25",
-    "lang": "java"
-   },
-   {
-    "title": "Maximum Subarray With Equal Products",
-    "url": "https://leetcode.com/problems/maximum-subarray-with-equal-products/",
-    "date": "2026-11-24",
     "lang": "java"
    }
   ]
