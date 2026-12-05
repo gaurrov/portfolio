@@ -728,10 +728,10 @@ window.PORTFOLIO_DATA = {
  "atcoder": {
   "handle": "gaurrov",
   "url": "https://atcoder.jp/users/gaurrov",
-  "rating": 983,
+  "rating": 956,
   "highest": 983,
-  "contests": 7,
-  "solved": null,
+  "contests": 8,
+  "solved": 41,
   "history": [
    209,
    587,
@@ -739,7 +739,8 @@ window.PORTFOLIO_DATA = {
    770,
    918,
    960,
-   983
+   983,
+   956
   ],
   "contestHistory": [
    {
@@ -797,6 +798,14 @@ window.PORTFOLIO_DATA = {
     "old": 960,
     "rating": 983,
     "url": "https://atcoder.jp/contests/abc484/standings"
+   },
+   {
+    "name": "AtCoder Beginner Contest 487",
+    "date": "2026-12-05",
+    "rank": 4344,
+    "old": 983,
+    "rating": 956,
+    "url": "https://atcoder.jp/contests/abc487/standings"
    }
   ]
  },
