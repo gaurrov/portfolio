@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 237,
   "activeDays": 311,
-  "submissionsLastYear": 1126,
+  "submissionsLastYear": 1130,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -321,7 +321,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-02": 1,
    "2026-12-03": 1,
    "2026-12-04": 2,
-   "2026-12-05": 2,
+   "2026-12-05": 6,
    "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
@@ -463,6 +463,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "House Robber",
+    "url": "https://leetcode.com/problems/house-robber/",
+    "date": "2026-12-05",
+    "lang": "java"
+   },
+   {
     "title": "Climbing Stairs",
     "url": "https://leetcode.com/problems/climbing-stairs/",
     "date": "2026-12-05",
@@ -526,12 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "Maximum Number of Items From Sale I",
     "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i/",
     "date": "2026-11-27",
-    "lang": "java"
-   },
-   {
-    "title": "Stone Removal Game",
-    "url": "https://leetcode.com/problems/stone-removal-game/",
-    "date": "2026-11-26",
     "lang": "java"
    }
   ]
