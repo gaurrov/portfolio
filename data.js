@@ -12,14 +12,14 @@ window.PORTFOLIO_DATA = {
    "Hard": 56
   },
   "totals": {
-   "All": 4129,
+   "All": 4133,
    "Easy": 978,
-   "Medium": 2155,
-   "Hard": 996
+   "Medium": 2158,
+   "Hard": 997
   },
   "streak": 237,
-  "activeDays": 311,
-  "submissionsLastYear": 1130,
+  "activeDays": 310,
+  "submissionsLastYear": 1129,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -322,7 +322,6 @@ window.PORTFOLIO_DATA = {
    "2026-12-03": 1,
    "2026-12-04": 2,
    "2026-12-05": 6,
-   "2025-12-05": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
    "2025-12-11": 1,
@@ -731,7 +730,7 @@ window.PORTFOLIO_DATA = {
   "rating": 956,
   "highest": 983,
   "contests": 8,
-  "solved": 41,
+  "solved": 44,
   "history": [
    209,
    587,
