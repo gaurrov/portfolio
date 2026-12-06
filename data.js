@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 91582,
   "solved": {
-   "All": 731,
+   "All": 732,
    "Easy": 352,
    "Medium": 323,
-   "Hard": 56
+   "Hard": 57
   },
   "totals": {
    "All": 4137,
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2160,
    "Hard": 998
   },
-  "streak": 237,
-  "activeDays": 310,
-  "submissionsLastYear": 1129,
+  "streak": 238,
+  "activeDays": 311,
+  "submissionsLastYear": 1130,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -322,6 +322,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-03": 1,
    "2026-12-04": 2,
    "2026-12-05": 6,
+   "2026-12-06": 1,
    "2025-12-06": 3,
    "2025-12-09": 2,
    "2025-12-11": 1,
@@ -391,7 +392,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 635
+    "count": 636
    },
    {
     "name": "Python",
@@ -456,11 +457,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 16,
+    "progress": 19,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Valid Arrangement of Pairs",
+    "url": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+    "date": "2026-12-06",
+    "lang": "java"
+   },
    {
     "title": "House Robber",
     "url": "https://leetcode.com/problems/house-robber/",
@@ -525,12 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "Maximum Number of Items From Sale II",
     "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
     "date": "2026-11-28",
-    "lang": "java"
-   },
-   {
-    "title": "Maximum Number of Items From Sale I",
-    "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i/",
-    "date": "2026-11-27",
     "lang": "java"
    }
   ]
