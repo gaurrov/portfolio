@@ -12,10 +12,10 @@ window.PORTFOLIO_DATA = {
    "Hard": 56
   },
   "totals": {
-   "All": 4133,
-   "Easy": 978,
-   "Medium": 2158,
-   "Hard": 997
+   "All": 4137,
+   "Easy": 979,
+   "Medium": 2160,
+   "Hard": 998
   },
   "streak": 237,
   "activeDays": 310,
