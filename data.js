@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 91582,
   "solved": {
-   "All": 732,
+   "All": 733,
    "Easy": 352,
-   "Medium": 323,
+   "Medium": 324,
    "Hard": 57
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 238,
   "activeDays": 311,
-  "submissionsLastYear": 1130,
+  "submissionsLastYear": 1131,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -322,7 +322,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-03": 1,
    "2026-12-04": 2,
    "2026-12-05": 6,
-   "2026-12-06": 1,
+   "2026-12-06": 2,
    "2025-12-06": 3,
    "2025-12-09": 2,
    "2025-12-11": 1,
@@ -392,7 +392,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 636
+    "count": 637
    },
    {
     "name": "Python",
@@ -463,6 +463,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Minimum Falling Path Sum",
+    "url": "https://leetcode.com/problems/minimum-falling-path-sum/",
+    "date": "2026-12-06",
+    "lang": "java"
+   },
+   {
     "title": "Valid Arrangement of Pairs",
     "url": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
     "date": "2026-12-06",
@@ -526,12 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "Process Restricted Friend Requests",
     "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
     "date": "2026-11-29",
-    "lang": "java"
-   },
-   {
-    "title": "Maximum Number of Items From Sale II",
-    "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
-    "date": "2026-11-28",
     "lang": "java"
    }
   ]
