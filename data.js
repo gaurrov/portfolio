@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 239,
   "activeDays": 311,
-  "submissionsLastYear": 1130,
+  "submissionsLastYear": 1132,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -323,7 +323,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-04": 2,
    "2026-12-05": 6,
    "2026-12-06": 2,
-   "2026-12-07": 2,
+   "2026-12-07": 4,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -463,6 +463,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Shortest Path in Binary Matrix",
+    "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+    "date": "2026-12-07",
+    "lang": "java"
+   },
+   {
     "title": "Minimum Number of Food Buckets to Feed the Hamsters",
     "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
     "date": "2026-12-07",
@@ -526,12 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "Smallest String With Swaps",
     "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
     "date": "2026-12-02",
-    "lang": "java"
-   },
-   {
-    "title": "Ugly Number III",
-    "url": "https://leetcode.com/problems/ugly-number-iii/",
-    "date": "2026-12-01",
     "lang": "java"
    }
   ]
