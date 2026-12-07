@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 91582,
   "solved": {
-   "All": 733,
+   "All": 734,
    "Easy": 352,
-   "Medium": 324,
+   "Medium": 325,
    "Hard": 57
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 239,
   "activeDays": 311,
-  "submissionsLastYear": 1129,
+  "submissionsLastYear": 1130,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -323,7 +323,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-04": 2,
    "2026-12-05": 6,
    "2026-12-06": 2,
-   "2026-12-07": 1,
+   "2026-12-07": 2,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -392,7 +392,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 637
+    "count": 638
    },
    {
     "name": "Python",
@@ -457,11 +457,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 19,
+    "progress": 22,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+    "date": "2026-12-07",
+    "lang": "java"
+   },
    {
     "title": "Sort Colors",
     "url": "https://leetcode.com/problems/sort-colors/",
@@ -526,12 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "Ugly Number III",
     "url": "https://leetcode.com/problems/ugly-number-iii/",
     "date": "2026-12-01",
-    "lang": "java"
-   },
-   {
-    "title": "Apply Discount Every n Orders",
-    "url": "https://leetcode.com/problems/apply-discount-every-n-orders/",
-    "date": "2026-11-30",
     "lang": "java"
    }
   ]
