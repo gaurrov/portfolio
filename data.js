@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 239,
   "activeDays": 311,
-  "submissionsLastYear": 1134,
+  "submissionsLastYear": 1135,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -323,7 +323,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-04": 2,
    "2026-12-05": 6,
    "2026-12-06": 2,
-   "2026-12-07": 6,
+   "2026-12-07": 7,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -463,6 +463,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Rotting Oranges",
+    "url": "https://leetcode.com/problems/rotting-oranges/",
+    "date": "2026-12-07",
+    "lang": "java"
+   },
+   {
     "title": "Number of Provinces",
     "url": "https://leetcode.com/problems/number-of-provinces/",
     "date": "2026-12-07",
@@ -526,12 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "First Matching Character From Both Ends",
     "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
     "date": "2026-12-04",
-    "lang": "java"
-   },
-   {
-    "title": "Sort Items by Groups Respecting Dependencies",
-    "url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
-    "date": "2026-12-03",
     "lang": "java"
    }
   ]
@@ -1240,6 +1240,14 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
+    "name": "HOPE_website",
+    "url": "https://github.com/gaurrov/HOPE_website",
+    "language": null,
+    "stars": 0,
+    "pushed": "2026-12-07",
+    "description": ""
+   },
+   {
     "name": "portfolio",
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
@@ -1251,14 +1259,6 @@ window.PORTFOLIO_DATA = {
     "name": "DRL",
     "url": "https://github.com/gaurrov/DRL",
     "language": "Python",
-    "stars": 0,
-    "pushed": "2026-11-12",
-    "description": ""
-   },
-   {
-    "name": "HOPE_website",
-    "url": "https://github.com/gaurrov/HOPE_website",
-    "language": null,
     "stars": 0,
     "pushed": "2026-11-12",
     "description": ""
