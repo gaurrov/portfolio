@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2160,
    "Hard": 998
   },
-  "streak": 238,
-  "activeDays": 310,
-  "submissionsLastYear": 1128,
+  "streak": 239,
+  "activeDays": 311,
+  "submissionsLastYear": 1129,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -323,6 +323,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-04": 2,
    "2026-12-05": 6,
    "2026-12-06": 2,
+   "2026-12-07": 1,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -462,6 +463,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Sort Colors",
+    "url": "https://leetcode.com/problems/sort-colors/",
+    "date": "2026-12-07",
+    "lang": "java"
+   },
+   {
     "title": "Minimum Falling Path Sum",
     "url": "https://leetcode.com/problems/minimum-falling-path-sum/",
     "date": "2026-12-06",
@@ -525,12 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "Apply Discount Every n Orders",
     "url": "https://leetcode.com/problems/apply-discount-every-n-orders/",
     "date": "2026-11-30",
-    "lang": "java"
-   },
-   {
-    "title": "Process Restricted Friend Requests",
-    "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
-    "date": "2026-11-29",
     "lang": "java"
    }
   ]
