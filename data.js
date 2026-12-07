@@ -4,7 +4,7 @@ window.PORTFOLIO_DATA = {
  "leetcode": {
   "handle": "Gaurrov",
   "url": "https://leetcode.com/u/Gaurrov/",
-  "ranking": 91582,
+  "ranking": 90618,
   "solved": {
    "All": 734,
    "Easy": 352,
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 239,
   "activeDays": 311,
-  "submissionsLastYear": 1132,
+  "submissionsLastYear": 1134,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -323,7 +323,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-04": 2,
    "2026-12-05": 6,
    "2026-12-06": 2,
-   "2026-12-07": 4,
+   "2026-12-07": 6,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -463,6 +463,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Number of Provinces",
+    "url": "https://leetcode.com/problems/number-of-provinces/",
+    "date": "2026-12-07",
+    "lang": "java"
+   },
+   {
     "title": "Shortest Path in Binary Matrix",
     "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
     "date": "2026-12-07",
@@ -526,12 +532,6 @@ window.PORTFOLIO_DATA = {
     "title": "Sort Items by Groups Respecting Dependencies",
     "url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
     "date": "2026-12-03",
-    "lang": "java"
-   },
-   {
-    "title": "Smallest String With Swaps",
-    "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
-    "date": "2026-12-02",
     "lang": "java"
    }
   ]
