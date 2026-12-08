@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 90320,
   "solved": {
-   "All": 735,
+   "All": 736,
    "Easy": 352,
-   "Medium": 326,
+   "Medium": 327,
    "Hard": 57
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 240,
   "activeDays": 312,
-  "submissionsLastYear": 1137,
+  "submissionsLastYear": 1138,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -324,7 +324,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-05": 6,
    "2026-12-06": 2,
    "2026-12-07": 7,
-   "2026-12-08": 2,
+   "2026-12-08": 3,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -393,7 +393,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 639
+    "count": 640
    },
    {
     "name": "Python",
@@ -464,6 +464,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Course Schedule",
+    "url": "https://leetcode.com/problems/course-schedule/",
+    "date": "2026-12-08",
+    "lang": "java"
+   },
+   {
     "title": "Minimum Average Difference",
     "url": "https://leetcode.com/problems/minimum-average-difference/",
     "date": "2026-12-08",
@@ -527,12 +533,6 @@ window.PORTFOLIO_DATA = {
     "title": "Resulting String After Adjacent Removals",
     "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
     "date": "2026-12-05",
-    "lang": "java"
-   },
-   {
-    "title": "Delete Node in a Linked List",
-    "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
-    "date": "2026-12-04",
     "lang": "java"
    }
   ]
