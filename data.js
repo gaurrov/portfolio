@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 90320,
   "solved": {
-   "All": 737,
+   "All": 738,
    "Easy": 352,
-   "Medium": 328,
+   "Medium": 329,
    "Hard": 57
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 240,
   "activeDays": 312,
-  "submissionsLastYear": 1139,
+  "submissionsLastYear": 1141,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -324,7 +324,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-05": 6,
    "2026-12-06": 2,
    "2026-12-07": 7,
-   "2026-12-08": 4,
+   "2026-12-08": 6,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -393,7 +393,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 641
+    "count": 642
    },
    {
     "name": "Python",
@@ -464,6 +464,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Course Schedule IV",
+    "url": "https://leetcode.com/problems/course-schedule-iv/",
+    "date": "2026-12-08",
+    "lang": "java"
+   },
+   {
     "title": "Course Schedule II",
     "url": "https://leetcode.com/problems/course-schedule-ii/",
     "date": "2026-12-08",
@@ -526,12 +532,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "House Robber",
     "url": "https://leetcode.com/problems/house-robber/",
-    "date": "2026-12-05",
-    "lang": "java"
-   },
-   {
-    "title": "Climbing Stairs",
-    "url": "https://leetcode.com/problems/climbing-stairs/",
     "date": "2026-12-05",
     "lang": "java"
    }
@@ -1200,6 +1200,13 @@ window.PORTFOLIO_DATA = {
    {
     "text": "Pushed to gaurrov/HOPE_website",
     "kind": "push",
+    "date": "2026-12-08",
+    "times": 1,
+    "url": "https://github.com/gaurrov/HOPE_website"
+   },
+   {
+    "text": "Pushed to gaurrov/HOPE_website",
+    "kind": "push",
     "date": "2026-12-07",
     "times": 1,
     "url": "https://github.com/gaurrov/HOPE_website"
@@ -1249,17 +1256,17 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "HOPE_website",
-    "url": "https://github.com/gaurrov/HOPE_website",
-    "language": null,
+    "name": "portfolio",
+    "url": "https://github.com/gaurrov/portfolio",
+    "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-08",
     "description": ""
    },
    {
-    "name": "portfolio",
-    "url": "https://github.com/gaurrov/portfolio",
-    "language": "JavaScript",
+    "name": "HOPE_website",
+    "url": "https://github.com/gaurrov/HOPE_website",
+    "language": null,
     "stars": 0,
     "pushed": "2026-12-08",
     "description": ""
