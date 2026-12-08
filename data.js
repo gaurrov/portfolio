@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 90618,
   "solved": {
-   "All": 734,
+   "All": 735,
    "Easy": 352,
-   "Medium": 325,
+   "Medium": 326,
    "Hard": 57
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2160,
    "Hard": 998
   },
-  "streak": 239,
-  "activeDays": 311,
-  "submissionsLastYear": 1135,
+  "streak": 240,
+  "activeDays": 312,
+  "submissionsLastYear": 1137,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -324,6 +324,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-05": 6,
    "2026-12-06": 2,
    "2026-12-07": 7,
+   "2026-12-08": 2,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -392,7 +393,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 638
+    "count": 639
    },
    {
     "name": "Python",
@@ -457,11 +458,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 22,
+    "progress": 25,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Minimum Average Difference",
+    "url": "https://leetcode.com/problems/minimum-average-difference/",
+    "date": "2026-12-08",
+    "lang": "java"
+   },
    {
     "title": "Rotting Oranges",
     "url": "https://leetcode.com/problems/rotting-oranges/",
@@ -525,12 +532,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Delete Node in a Linked List",
     "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
-    "date": "2026-12-04",
-    "lang": "java"
-   },
-   {
-    "title": "First Matching Character From Both Ends",
-    "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
     "date": "2026-12-04",
     "lang": "java"
    }
