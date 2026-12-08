@@ -1198,6 +1198,13 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 0,
   "activity": [
    {
+    "text": "Pushed to gaurrov/HOPE_website",
+    "kind": "push",
+    "date": "2026-12-07",
+    "times": 1,
+    "url": "https://github.com/gaurrov/HOPE_website"
+   },
+   {
     "text": "Pushed to gaurrov/portfolio",
     "kind": "push",
     "date": "2026-11-16",
