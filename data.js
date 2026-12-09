@@ -6,8 +6,8 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 89415,
   "solved": {
-   "All": 739,
-   "Easy": 352,
+   "All": 740,
+   "Easy": 353,
    "Medium": 329,
    "Hard": 58
   },
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 241,
   "activeDays": 313,
-  "submissionsLastYear": 1144,
+  "submissionsLastYear": 1147,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -325,7 +325,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-06": 2,
    "2026-12-07": 7,
    "2026-12-08": 6,
-   "2026-12-09": 3,
+   "2026-12-09": 6,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -402,7 +402,7 @@ window.PORTFOLIO_DATA = {
    },
    {
     "name": "MySQL",
-    "count": 40
+    "count": 41
    },
    {
     "name": "C",
@@ -465,6 +465,24 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Triangle Judgement",
+    "url": "https://leetcode.com/problems/triangle-judgement/",
+    "date": "2026-12-09",
+    "lang": "mysql"
+   },
+   {
+    "title": "Find Customer Referee",
+    "url": "https://leetcode.com/problems/find-customer-referee/",
+    "date": "2026-12-09",
+    "lang": "mysql"
+   },
+   {
+    "title": "Is Graph Bipartite?",
+    "url": "https://leetcode.com/problems/is-graph-bipartite/",
+    "date": "2026-12-09",
+    "lang": "java"
+   },
+   {
     "title": "Match Substring After Replacement",
     "url": "https://leetcode.com/problems/match-substring-after-replacement/",
     "date": "2026-12-09",
@@ -516,24 +534,6 @@ window.PORTFOLIO_DATA = {
     "title": "Shortest Path in Binary Matrix",
     "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
     "date": "2026-12-07",
-    "lang": "java"
-   },
-   {
-    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
-    "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
-    "date": "2026-12-07",
-    "lang": "java"
-   },
-   {
-    "title": "Sort Colors",
-    "url": "https://leetcode.com/problems/sort-colors/",
-    "date": "2026-12-07",
-    "lang": "java"
-   },
-   {
-    "title": "Minimum Falling Path Sum",
-    "url": "https://leetcode.com/problems/minimum-falling-path-sum/",
-    "date": "2026-12-06",
     "lang": "java"
    }
   ]
@@ -826,7 +826,7 @@ window.PORTFOLIO_DATA = {
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 543,
+  "contributionsLastYear": 544,
   "contributionLevels": {
    "2025-12-07": 0,
    "2025-12-14": 0,
@@ -1197,17 +1197,17 @@ window.PORTFOLIO_DATA = {
    "2026-11-28": 0,
    "2026-12-05": 0
   },
-  "pullRequestsRecent": 1,
+  "pullRequestsRecent": 2,
   "activity": [
    {
-    "text": "Merged a pull request in gaurrov/WASP",
+    "text": "Opened a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-09",
-    "times": 1,
+    "times": 2,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
-    "text": "Opened a pull request in gaurrov/WASP",
+    "text": "Merged a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-09",
     "times": 1,
@@ -1272,17 +1272,17 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "portfolio",
-    "url": "https://github.com/gaurrov/portfolio",
-    "language": "JavaScript",
+    "name": "WASP",
+    "url": "https://github.com/gaurrov/WASP",
+    "language": "Python",
     "stars": 0,
     "pushed": "2026-12-09",
     "description": ""
    },
    {
-    "name": "WASP",
-    "url": "https://github.com/gaurrov/WASP",
-    "language": "Python",
+    "name": "portfolio",
+    "url": "https://github.com/gaurrov/portfolio",
+    "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-09",
     "description": ""
