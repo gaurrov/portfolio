@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 89415,
   "solved": {
-   "All": 738,
+   "All": 739,
    "Easy": 352,
    "Medium": 329,
-   "Hard": 57
+   "Hard": 58
   },
   "totals": {
    "All": 4138,
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 241,
   "activeDays": 313,
-  "submissionsLastYear": 1142,
+  "submissionsLastYear": 1144,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -325,7 +325,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-06": 2,
    "2026-12-07": 7,
    "2026-12-08": 6,
-   "2026-12-09": 1,
+   "2026-12-09": 3,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -394,7 +394,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 642
+    "count": 643
    },
    {
     "name": "Python",
@@ -459,11 +459,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 25,
+    "progress": 29,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Match Substring After Replacement",
+    "url": "https://leetcode.com/problems/match-substring-after-replacement/",
+    "date": "2026-12-09",
+    "lang": "java"
+   },
    {
     "title": "Find Followers Count",
     "url": "https://leetcode.com/problems/find-followers-count/",
@@ -527,12 +533,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Minimum Falling Path Sum",
     "url": "https://leetcode.com/problems/minimum-falling-path-sum/",
-    "date": "2026-12-06",
-    "lang": "java"
-   },
-   {
-    "title": "Valid Arrangement of Pairs",
-    "url": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
     "date": "2026-12-06",
     "lang": "java"
    }
