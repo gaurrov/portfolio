@@ -825,7 +825,7 @@ window.PORTFOLIO_DATA = {
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 540,
+  "contributionsLastYear": 543,
   "contributionLevels": {
    "2025-12-07": 0,
    "2025-12-14": 0,
@@ -1038,7 +1038,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-18": 1,
    "2026-11-25": 0,
    "2026-12-02": 0,
-   "2026-12-09": 0,
+   "2026-12-09": 1,
    "2025-12-11": 0,
    "2025-12-18": 1,
    "2025-12-25": 0,
@@ -1196,8 +1196,22 @@ window.PORTFOLIO_DATA = {
    "2026-11-28": 0,
    "2026-12-05": 0
   },
-  "pullRequestsRecent": 0,
+  "pullRequestsRecent": 1,
   "activity": [
+   {
+    "text": "Merged a pull request in gaurrov/WASP",
+    "kind": "pr",
+    "date": "2026-12-09",
+    "times": 1,
+    "url": "https://github.com/gaurrov/WASP"
+   },
+   {
+    "text": "Opened a pull request in gaurrov/WASP",
+    "kind": "pr",
+    "date": "2026-12-09",
+    "times": 1,
+    "url": "https://github.com/gaurrov/WASP"
+   },
    {
     "text": "Pushed to gaurrov/HOPE_website",
     "kind": "push",
@@ -1257,6 +1271,14 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
+    "name": "WASP",
+    "url": "https://github.com/gaurrov/WASP",
+    "language": "Python",
+    "stars": 0,
+    "pushed": "2026-12-09",
+    "description": ""
+   },
+   {
     "name": "portfolio",
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
@@ -1294,14 +1316,6 @@ window.PORTFOLIO_DATA = {
     "language": "Python",
     "stars": 0,
     "pushed": "2026-11-03",
-    "description": ""
-   },
-   {
-    "name": "WASP",
-    "url": "https://github.com/gaurrov/WASP",
-    "language": "Python",
-    "stars": 0,
-    "pushed": "2026-10-28",
     "description": ""
    }
   ],
