@@ -18,8 +18,8 @@ window.PORTFOLIO_DATA = {
    "Hard": 999
   },
   "streak": 241,
-  "activeDays": 313,
-  "submissionsLastYear": 1147,
+  "activeDays": 312,
+  "submissionsLastYear": 1145,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -326,7 +326,6 @@ window.PORTFOLIO_DATA = {
    "2026-12-07": 7,
    "2026-12-08": 6,
    "2026-12-09": 6,
-   "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
    "2025-12-19": 1,
@@ -826,7 +825,7 @@ window.PORTFOLIO_DATA = {
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 544,
+  "contributionsLastYear": 562,
   "contributionLevels": {
    "2025-12-07": 0,
    "2025-12-14": 0,
@@ -1039,7 +1038,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-18": 1,
    "2026-11-25": 0,
    "2026-12-02": 0,
-   "2026-12-09": 1,
+   "2026-12-09": 3,
    "2025-12-11": 0,
    "2025-12-18": 1,
    "2025-12-25": 0,
@@ -1200,17 +1199,17 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 2,
   "activity": [
    {
-    "text": "Opened a pull request in gaurrov/WASP",
+    "text": "Merged a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-09",
     "times": 2,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
-    "text": "Merged a pull request in gaurrov/WASP",
+    "text": "Opened a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-09",
-    "times": 1,
+    "times": 2,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
