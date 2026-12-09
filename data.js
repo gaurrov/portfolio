@@ -1260,28 +1260,21 @@ window.PORTFOLIO_DATA = {
     "date": "2026-11-11",
     "times": 1,
     "url": "https://github.com/KanishJebaMathewM/Truxify"
-   },
-   {
-    "text": "Pushed to gaurrov/portfolio",
-    "kind": "push",
-    "date": "2026-11-09",
-    "times": 1,
-    "url": "https://github.com/gaurrov/portfolio"
    }
   ],
   "recentRepos": [
    {
-    "name": "WASP",
-    "url": "https://github.com/gaurrov/WASP",
-    "language": "Python",
+    "name": "portfolio",
+    "url": "https://github.com/gaurrov/portfolio",
+    "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-09",
     "description": ""
    },
    {
-    "name": "portfolio",
-    "url": "https://github.com/gaurrov/portfolio",
-    "language": "JavaScript",
+    "name": "WASP",
+    "url": "https://github.com/gaurrov/WASP",
+    "language": "Python",
     "stars": 0,
     "pushed": "2026-12-09",
     "description": ""
