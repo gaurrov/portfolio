@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2160,
    "Hard": 999
   },
-  "streak": 240,
-  "activeDays": 312,
-  "submissionsLastYear": 1141,
+  "streak": 241,
+  "activeDays": 313,
+  "submissionsLastYear": 1142,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -325,6 +325,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-06": 2,
    "2026-12-07": 7,
    "2026-12-08": 6,
+   "2026-12-09": 1,
    "2025-12-09": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
@@ -464,6 +465,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Find Followers Count",
+    "url": "https://leetcode.com/problems/find-followers-count/",
+    "date": "2026-12-09",
+    "lang": "mysql"
+   },
+   {
     "title": "Course Schedule IV",
     "url": "https://leetcode.com/problems/course-schedule-iv/",
     "date": "2026-12-08",
@@ -527,12 +534,6 @@ window.PORTFOLIO_DATA = {
     "title": "Valid Arrangement of Pairs",
     "url": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
     "date": "2026-12-06",
-    "lang": "java"
-   },
-   {
-    "title": "House Robber",
-    "url": "https://leetcode.com/problems/house-robber/",
-    "date": "2026-12-05",
     "lang": "java"
    }
   ]
@@ -1271,17 +1272,17 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "WASP",
-    "url": "https://github.com/gaurrov/WASP",
-    "language": "Python",
+    "name": "portfolio",
+    "url": "https://github.com/gaurrov/portfolio",
+    "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-09",
     "description": ""
    },
    {
-    "name": "portfolio",
-    "url": "https://github.com/gaurrov/portfolio",
-    "language": "JavaScript",
+    "name": "WASP",
+    "url": "https://github.com/gaurrov/WASP",
+    "language": "Python",
     "stars": 0,
     "pushed": "2026-12-09",
     "description": ""
