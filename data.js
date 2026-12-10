@@ -826,7 +826,7 @@ window.PORTFOLIO_DATA = {
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 591,
+  "contributionsLastYear": 598,
   "contributionLevels": {
    "2025-12-07": 0,
    "2025-12-14": 0,
@@ -1092,7 +1092,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-19": 0,
    "2026-11-26": 0,
    "2026-12-03": 0,
-   "2026-12-10": 3,
+   "2026-12-10": 4,
    "2025-12-12": 0,
    "2025-12-19": 0,
    "2025-12-26": 0,
@@ -1198,20 +1198,20 @@ window.PORTFOLIO_DATA = {
    "2026-11-28": 0,
    "2026-12-05": 0
   },
-  "pullRequestsRecent": 11,
+  "pullRequestsRecent": 13,
   "activity": [
    {
     "text": "Merged a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-10",
-    "times": 7,
+    "times": 9,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
     "text": "Opened a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-10",
-    "times": 6,
+    "times": 8,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
