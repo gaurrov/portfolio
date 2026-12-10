@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 242,
   "activeDays": 313,
-  "submissionsLastYear": 1147,
+  "submissionsLastYear": 1148,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -326,7 +326,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-07": 7,
    "2026-12-08": 6,
    "2026-12-09": 6,
-   "2026-12-10": 2,
+   "2026-12-10": 3,
    "2025-12-11": 1,
    "2025-12-12": 3,
    "2025-12-19": 1,
@@ -465,6 +465,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Permutations",
+    "url": "https://leetcode.com/problems/permutations/",
+    "date": "2026-12-10",
+    "lang": "java"
+   },
+   {
     "title": "Replace Elements in an Array",
     "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
     "date": "2026-12-10",
@@ -527,12 +533,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Rotting Oranges",
     "url": "https://leetcode.com/problems/rotting-oranges/",
-    "date": "2026-12-07",
-    "lang": "java"
-   },
-   {
-    "title": "Number of Provinces",
-    "url": "https://leetcode.com/problems/number-of-provinces/",
     "date": "2026-12-07",
     "lang": "java"
    }
@@ -826,7 +826,7 @@ window.PORTFOLIO_DATA = {
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 580,
+  "contributionsLastYear": 591,
   "contributionLevels": {
    "2025-12-07": 0,
    "2025-12-14": 0,
@@ -1092,7 +1092,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-19": 0,
    "2026-11-26": 0,
    "2026-12-03": 0,
-   "2026-12-10": 2,
+   "2026-12-10": 3,
    "2025-12-12": 0,
    "2025-12-19": 0,
    "2025-12-26": 0,
@@ -1198,20 +1198,20 @@ window.PORTFOLIO_DATA = {
    "2026-11-28": 0,
    "2026-12-05": 0
   },
-  "pullRequestsRecent": 8,
+  "pullRequestsRecent": 11,
   "activity": [
    {
     "text": "Merged a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-10",
-    "times": 4,
+    "times": 7,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
     "text": "Opened a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-10",
-    "times": 3,
+    "times": 6,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
@@ -1226,6 +1226,13 @@ window.PORTFOLIO_DATA = {
     "kind": "pr",
     "date": "2026-12-09",
     "times": 4,
+    "url": "https://github.com/gaurrov/WASP"
+   },
+   {
+    "text": "Pushed to gaurrov/WASP",
+    "kind": "push",
+    "date": "2026-12-09",
+    "times": 1,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
