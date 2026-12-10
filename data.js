@@ -4,7 +4,7 @@ window.PORTFOLIO_DATA = {
  "leetcode": {
   "handle": "Gaurrov",
   "url": "https://leetcode.com/u/Gaurrov/",
-  "ranking": 89415,
+  "ranking": 88462,
   "solved": {
    "All": 741,
    "Easy": 353,
@@ -1201,6 +1201,13 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 13,
   "activity": [
    {
+    "text": "Pushed to gaurrov/WASP",
+    "kind": "push",
+    "date": "2026-12-10",
+    "times": 1,
+    "url": "https://github.com/gaurrov/WASP"
+   },
+   {
     "text": "Merged a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-10",
@@ -1287,17 +1294,17 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "WASP",
-    "url": "https://github.com/gaurrov/WASP",
-    "language": "Python",
+    "name": "portfolio",
+    "url": "https://github.com/gaurrov/portfolio",
+    "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-10",
     "description": ""
    },
    {
-    "name": "portfolio",
-    "url": "https://github.com/gaurrov/portfolio",
-    "language": "JavaScript",
+    "name": "WASP",
+    "url": "https://github.com/gaurrov/WASP",
+    "language": "Python",
     "stars": 0,
     "pushed": "2026-12-10",
     "description": ""
