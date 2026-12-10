@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 89415,
   "solved": {
-   "All": 740,
+   "All": 741,
    "Easy": 353,
-   "Medium": 329,
+   "Medium": 330,
    "Hard": 58
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2160,
    "Hard": 999
   },
-  "streak": 241,
-  "activeDays": 312,
-  "submissionsLastYear": 1145,
+  "streak": 242,
+  "activeDays": 313,
+  "submissionsLastYear": 1147,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -326,6 +326,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-07": 7,
    "2026-12-08": 6,
    "2026-12-09": 6,
+   "2026-12-10": 2,
    "2025-12-11": 1,
    "2025-12-12": 3,
    "2025-12-19": 1,
@@ -393,7 +394,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 643
+    "count": 644
    },
    {
     "name": "Python",
@@ -458,11 +459,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 29,
+    "progress": 32,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Replace Elements in an Array",
+    "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
+    "date": "2026-12-10",
+    "lang": "java"
+   },
    {
     "title": "Triangle Judgement",
     "url": "https://leetcode.com/problems/triangle-judgement/",
@@ -526,12 +533,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Number of Provinces",
     "url": "https://leetcode.com/problems/number-of-provinces/",
-    "date": "2026-12-07",
-    "lang": "java"
-   },
-   {
-    "title": "Shortest Path in Binary Matrix",
-    "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
     "date": "2026-12-07",
     "lang": "java"
    }
@@ -825,7 +826,7 @@ window.PORTFOLIO_DATA = {
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 569,
+  "contributionsLastYear": 574,
   "contributionLevels": {
    "2025-12-07": 0,
    "2025-12-14": 0,
@@ -1197,8 +1198,22 @@ window.PORTFOLIO_DATA = {
    "2026-11-28": 0,
    "2026-12-05": 0
   },
-  "pullRequestsRecent": 5,
+  "pullRequestsRecent": 6,
   "activity": [
+   {
+    "text": "Merged a pull request in gaurrov/WASP",
+    "kind": "pr",
+    "date": "2026-12-10",
+    "times": 2,
+    "url": "https://github.com/gaurrov/WASP"
+   },
+   {
+    "text": "Opened a pull request in gaurrov/WASP",
+    "kind": "pr",
+    "date": "2026-12-10",
+    "times": 1,
+    "url": "https://github.com/gaurrov/WASP"
+   },
    {
     "text": "Opened a pull request in gaurrov/WASP",
     "kind": "pr",
@@ -1265,19 +1280,19 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "portfolio",
-    "url": "https://github.com/gaurrov/portfolio",
-    "language": "JavaScript",
+    "name": "WASP",
+    "url": "https://github.com/gaurrov/WASP",
+    "language": "Python",
     "stars": 0,
     "pushed": "2026-12-10",
     "description": ""
    },
    {
-    "name": "WASP",
-    "url": "https://github.com/gaurrov/WASP",
-    "language": "Python",
+    "name": "portfolio",
+    "url": "https://github.com/gaurrov/portfolio",
+    "language": "JavaScript",
     "stars": 0,
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "description": ""
    },
    {
