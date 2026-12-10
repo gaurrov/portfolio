@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 88462,
   "solved": {
-   "All": 741,
+   "All": 742,
    "Easy": 353,
-   "Medium": 330,
+   "Medium": 331,
    "Hard": 58
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 242,
   "activeDays": 313,
-  "submissionsLastYear": 1148,
+  "submissionsLastYear": 1149,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -326,7 +326,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-07": 7,
    "2026-12-08": 6,
    "2026-12-09": 6,
-   "2026-12-10": 3,
+   "2026-12-10": 4,
    "2025-12-11": 1,
    "2025-12-12": 3,
    "2025-12-19": 1,
@@ -394,7 +394,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 644
+    "count": 645
    },
    {
     "name": "Python",
@@ -465,6 +465,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Path With Minimum Effort",
+    "url": "https://leetcode.com/problems/path-with-minimum-effort/",
+    "date": "2026-12-10",
+    "lang": "java"
+   },
+   {
     "title": "Permutations",
     "url": "https://leetcode.com/problems/permutations/",
     "date": "2026-12-10",
@@ -528,12 +534,6 @@ window.PORTFOLIO_DATA = {
     "title": "Minimum Average Difference",
     "url": "https://leetcode.com/problems/minimum-average-difference/",
     "date": "2026-12-08",
-    "lang": "java"
-   },
-   {
-    "title": "Rotting Oranges",
-    "url": "https://leetcode.com/problems/rotting-oranges/",
-    "date": "2026-12-07",
     "lang": "java"
    }
   ]
@@ -826,7 +826,7 @@ window.PORTFOLIO_DATA = {
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 598,
+  "contributionsLastYear": 604,
   "contributionLevels": {
    "2025-12-07": 0,
    "2025-12-14": 0,
@@ -917,7 +917,7 @@ window.PORTFOLIO_DATA = {
    "2026-07-27": 1,
    "2026-08-03": 0,
    "2026-08-10": 0,
-   "2026-08-17": 1,
+   "2026-08-17": 2,
    "2026-08-24": 0,
    "2026-08-31": 0,
    "2026-09-07": 0,
@@ -965,7 +965,7 @@ window.PORTFOLIO_DATA = {
    "2026-06-23": 1,
    "2026-06-30": 0,
    "2026-07-07": 0,
-   "2026-07-14": 2,
+   "2026-07-14": 3,
    "2026-07-21": 0,
    "2026-07-28": 0,
    "2026-08-04": 0,
@@ -976,10 +976,10 @@ window.PORTFOLIO_DATA = {
    "2026-09-08": 0,
    "2026-09-15": 1,
    "2026-09-22": 1,
-   "2026-09-29": 1,
-   "2026-10-06": 1,
+   "2026-09-29": 2,
+   "2026-10-06": 2,
    "2026-10-13": 2,
-   "2026-10-20": 1,
+   "2026-10-20": 2,
    "2026-10-27": 2,
    "2026-11-03": 4,
    "2026-11-10": 0,
@@ -1018,7 +1018,7 @@ window.PORTFOLIO_DATA = {
    "2026-06-24": 0,
    "2026-07-01": 1,
    "2026-07-08": 0,
-   "2026-07-15": 1,
+   "2026-07-15": 2,
    "2026-07-22": 0,
    "2026-07-29": 0,
    "2026-08-05": 0,
@@ -1029,7 +1029,7 @@ window.PORTFOLIO_DATA = {
    "2026-09-09": 0,
    "2026-09-16": 1,
    "2026-09-23": 1,
-   "2026-09-30": 2,
+   "2026-09-30": 3,
    "2026-10-07": 1,
    "2026-10-14": 1,
    "2026-10-21": 1,
@@ -1039,7 +1039,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-18": 1,
    "2026-11-25": 0,
    "2026-12-02": 0,
-   "2026-12-09": 3,
+   "2026-12-09": 4,
    "2025-12-11": 0,
    "2025-12-18": 1,
    "2025-12-25": 0,
@@ -1118,7 +1118,7 @@ window.PORTFOLIO_DATA = {
    "2026-05-15": 0,
    "2026-05-22": 0,
    "2026-05-29": 0,
-   "2026-06-05": 2,
+   "2026-06-05": 3,
    "2026-06-12": 0,
    "2026-06-19": 0,
    "2026-06-26": 1,
@@ -1187,7 +1187,7 @@ window.PORTFOLIO_DATA = {
    "2026-09-12": 0,
    "2026-09-19": 0,
    "2026-09-26": 0,
-   "2026-10-03": 3,
+   "2026-10-03": 4,
    "2026-10-10": 1,
    "2026-10-17": 1,
    "2026-10-24": 1,
@@ -1198,27 +1198,27 @@ window.PORTFOLIO_DATA = {
    "2026-11-28": 0,
    "2026-12-05": 0
   },
-  "pullRequestsRecent": 13,
+  "pullRequestsRecent": 15,
   "activity": [
-   {
-    "text": "Pushed to gaurrov/WASP",
-    "kind": "push",
-    "date": "2026-12-10",
-    "times": 1,
-    "url": "https://github.com/gaurrov/WASP"
-   },
    {
     "text": "Merged a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-10",
-    "times": 9,
+    "times": 11,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
     "text": "Opened a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-10",
-    "times": 8,
+    "times": 10,
+    "url": "https://github.com/gaurrov/WASP"
+   },
+   {
+    "text": "Pushed to gaurrov/WASP",
+    "kind": "push",
+    "date": "2026-12-10",
+    "times": 1,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
@@ -1294,17 +1294,17 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "portfolio",
-    "url": "https://github.com/gaurrov/portfolio",
-    "language": "JavaScript",
+    "name": "WASP",
+    "url": "https://github.com/gaurrov/WASP",
+    "language": "Python",
     "stars": 0,
     "pushed": "2026-12-10",
     "description": ""
    },
    {
-    "name": "WASP",
-    "url": "https://github.com/gaurrov/WASP",
-    "language": "Python",
+    "name": "portfolio",
+    "url": "https://github.com/gaurrov/portfolio",
+    "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-10",
     "description": ""
