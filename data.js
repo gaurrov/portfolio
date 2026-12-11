@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 88462,
   "solved": {
-   "All": 742,
+   "All": 743,
    "Easy": 353,
-   "Medium": 331,
+   "Medium": 332,
    "Hard": 58
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2160,
    "Hard": 999
   },
-  "streak": 242,
-  "activeDays": 313,
-  "submissionsLastYear": 1149,
+  "streak": 243,
+  "activeDays": 314,
+  "submissionsLastYear": 1152,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -327,6 +327,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-08": 6,
    "2026-12-09": 6,
    "2026-12-10": 4,
+   "2026-12-11": 3,
    "2025-12-11": 1,
    "2025-12-12": 3,
    "2025-12-19": 1,
@@ -394,7 +395,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 645
+    "count": 646
    },
    {
     "name": "Python",
@@ -459,11 +460,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 32,
+    "progress": 35,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Subsequence After One Replacement",
+    "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+    "date": "2026-12-11",
+    "lang": "java"
+   },
    {
     "title": "Path With Minimum Effort",
     "url": "https://leetcode.com/problems/path-with-minimum-effort/",
@@ -527,12 +534,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Course Schedule",
     "url": "https://leetcode.com/problems/course-schedule/",
-    "date": "2026-12-08",
-    "lang": "java"
-   },
-   {
-    "title": "Minimum Average Difference",
-    "url": "https://leetcode.com/problems/minimum-average-difference/",
     "date": "2026-12-08",
     "lang": "java"
    }
