@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 87867,
   "solved": {
-   "All": 744,
+   "All": 745,
    "Easy": 353,
-   "Medium": 333,
+   "Medium": 334,
    "Hard": 58
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 243,
   "activeDays": 313,
-  "submissionsLastYear": 1153,
+  "submissionsLastYear": 1156,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -327,7 +327,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-08": 6,
    "2026-12-09": 6,
    "2026-12-10": 4,
-   "2026-12-11": 5,
+   "2026-12-11": 8,
    "2025-12-12": 3,
    "2025-12-19": 1,
    "2025-12-22": 2,
@@ -394,7 +394,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 647
+    "count": 648
    },
    {
     "name": "Python",
@@ -465,6 +465,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Count Primes",
+    "url": "https://leetcode.com/problems/count-primes/",
+    "date": "2026-12-11",
+    "lang": "java"
+   },
+   {
     "title": "Cheapest Flights Within K Stops",
     "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
     "date": "2026-12-11",
@@ -527,12 +533,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Course Schedule IV",
     "url": "https://leetcode.com/problems/course-schedule-iv/",
-    "date": "2026-12-08",
-    "lang": "java"
-   },
-   {
-    "title": "Course Schedule II",
-    "url": "https://leetcode.com/problems/course-schedule-ii/",
     "date": "2026-12-08",
     "lang": "java"
    }
@@ -1233,7 +1233,7 @@ window.PORTFOLIO_DATA = {
     "text": "Pushed to gaurrov/WASP",
     "kind": "push",
     "date": "2026-12-10",
-    "times": 4,
+    "times": 5,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
