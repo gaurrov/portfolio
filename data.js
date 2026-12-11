@@ -18,7 +18,7 @@ window.PORTFOLIO_DATA = {
    "Hard": 999
   },
   "streak": 243,
-  "activeDays": 314,
+  "activeDays": 313,
   "submissionsLastYear": 1153,
   "calendar": {
    "2026-01-03": 9,
@@ -327,8 +327,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-08": 6,
    "2026-12-09": 6,
    "2026-12-10": 4,
-   "2026-12-11": 4,
-   "2025-12-11": 1,
+   "2026-12-11": 5,
    "2025-12-12": 3,
    "2025-12-19": 1,
    "2025-12-22": 2,
@@ -1234,7 +1233,7 @@ window.PORTFOLIO_DATA = {
     "text": "Pushed to gaurrov/WASP",
     "kind": "push",
     "date": "2026-12-10",
-    "times": 3,
+    "times": 4,
     "url": "https://github.com/gaurrov/WASP"
    },
    {
