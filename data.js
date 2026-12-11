@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 87867,
   "solved": {
-   "All": 743,
+   "All": 744,
    "Easy": 353,
-   "Medium": 332,
+   "Medium": 333,
    "Hard": 58
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 243,
   "activeDays": 314,
-  "submissionsLastYear": 1152,
+  "submissionsLastYear": 1153,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -327,7 +327,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-08": 6,
    "2026-12-09": 6,
    "2026-12-10": 4,
-   "2026-12-11": 3,
+   "2026-12-11": 4,
    "2025-12-11": 1,
    "2025-12-12": 3,
    "2025-12-19": 1,
@@ -395,7 +395,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 646
+    "count": 647
    },
    {
     "name": "Python",
@@ -466,6 +466,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Cheapest Flights Within K Stops",
+    "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+    "date": "2026-12-11",
+    "lang": "java"
+   },
+   {
     "title": "Subsequence After One Replacement",
     "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
     "date": "2026-12-11",
@@ -528,12 +534,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Course Schedule II",
     "url": "https://leetcode.com/problems/course-schedule-ii/",
-    "date": "2026-12-08",
-    "lang": "java"
-   },
-   {
-    "title": "Course Schedule",
-    "url": "https://leetcode.com/problems/course-schedule/",
     "date": "2026-12-08",
     "lang": "java"
    }
