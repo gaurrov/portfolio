@@ -827,7 +827,7 @@ window.PORTFOLIO_DATA = {
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 610,
+  "contributionsLastYear": 613,
   "contributionLevels": {
    "2025-12-07": 0,
    "2025-12-14": 0,
@@ -1146,7 +1146,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-20": 0,
    "2026-11-27": 0,
    "2026-12-04": 0,
-   "2026-12-11": 0,
+   "2026-12-11": 1,
    "2025-12-13": 0,
    "2025-12-20": 0,
    "2025-12-27": 0,
@@ -1200,8 +1200,22 @@ window.PORTFOLIO_DATA = {
    "2026-11-28": 0,
    "2026-12-05": 0
   },
-  "pullRequestsRecent": 17,
+  "pullRequestsRecent": 18,
   "activity": [
+   {
+    "text": "Merged a pull request in gaurrov/WASP",
+    "kind": "pr",
+    "date": "2026-12-11",
+    "times": 1,
+    "url": "https://github.com/gaurrov/WASP"
+   },
+   {
+    "text": "Opened a pull request in gaurrov/WASP",
+    "kind": "pr",
+    "date": "2026-12-11",
+    "times": 1,
+    "url": "https://github.com/gaurrov/WASP"
+   },
    {
     "text": "Merged a pull request in gaurrov/WASP",
     "kind": "pr",
@@ -1285,30 +1299,23 @@ window.PORTFOLIO_DATA = {
     "date": "2026-11-11",
     "times": 2,
     "url": "https://github.com/gaurrov/HOPE_website"
-   },
-   {
-    "text": "Merged a pull request in KanishJebaMathewM/Truxify",
-    "kind": "pr",
-    "date": "2026-11-11",
-    "times": 1,
-    "url": "https://github.com/KanishJebaMathewM/Truxify"
    }
   ],
   "recentRepos": [
+   {
+    "name": "WASP",
+    "url": "https://github.com/gaurrov/WASP",
+    "language": "Python",
+    "stars": 0,
+    "pushed": "2026-12-11",
+    "description": ""
+   },
    {
     "name": "portfolio",
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-11",
-    "description": ""
-   },
-   {
-    "name": "WASP",
-    "url": "https://github.com/gaurrov/WASP",
-    "language": "Python",
-    "stars": 0,
-    "pushed": "2026-12-10",
     "description": ""
    },
    {
