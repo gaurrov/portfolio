@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 87867,
   "solved": {
-   "All": 745,
+   "All": 746,
    "Easy": 353,
-   "Medium": 334,
+   "Medium": 335,
    "Hard": 58
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2160,
    "Hard": 999
   },
-  "streak": 243,
-  "activeDays": 313,
-  "submissionsLastYear": 1156,
+  "streak": 244,
+  "activeDays": 314,
+  "submissionsLastYear": 1157,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -328,6 +328,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-09": 6,
    "2026-12-10": 4,
    "2026-12-11": 8,
+   "2026-12-12": 1,
    "2025-12-12": 3,
    "2025-12-19": 1,
    "2025-12-22": 2,
@@ -394,7 +395,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 648
+    "count": 649
    },
    {
     "name": "Python",
@@ -459,11 +460,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 35,
+    "progress": 38,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+    "date": "2026-12-12",
+    "lang": "java"
+   },
    {
     "title": "Count Primes",
     "url": "https://leetcode.com/problems/count-primes/",
@@ -529,12 +536,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://leetcode.com/problems/find-followers-count/",
     "date": "2026-12-09",
     "lang": "mysql"
-   },
-   {
-    "title": "Course Schedule IV",
-    "url": "https://leetcode.com/problems/course-schedule-iv/",
-    "date": "2026-12-08",
-    "lang": "java"
    }
   ]
  },
