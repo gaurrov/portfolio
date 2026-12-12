@@ -122,9 +122,23 @@
       const tick = () => draw(st);
       gsap.ticker.add(tick);
       tick(); // paint now: gsnCutout already dropped the CSS background
-      tl.to(".loader-bar i", { scaleX: 1, duration: 0.9, ease: "power2.inOut" })
-        .to(".loader-bar", { opacity: 0, duration: 0.3, ease: "power1.out" })
-        .to(st, { trace: 1, duration: 1.1, ease: "power2.inOut" }, "<")
+      // hold the trace until the GSN font is in (no mid-trace glyph swap) and startup work (ScrollTrigger refreshes on
+      // load/fonts, first raster, decoding the hero photo) has stopped dropping frames: 10 smooth frames in a row; 2.5s cap for slow machines
+      const lt = gsap.timeline({ paused: true }); // own timeline: the hero entrance (tl) plays now, under the sheet
+      const fontIn = document.fonts.load(`96px ${getComputedStyle(document.documentElement).getPropertyValue("--display")}`);
+      const loaded = new Promise((r) => (document.readyState === "complete" ? r() : addEventListener("load", r, { once: true })));
+      const settled = () => new Promise((r) => {
+        let last = performance.now(), calm = 0;
+        const f = (now) => {
+          calm = now - last < 25 ? calm + 1 : 0;
+          last = now;
+          calm >= 10 ? r() : requestAnimationFrame(f);
+        };
+        requestAnimationFrame(f);
+      });
+      const cap = new Promise((r) => setTimeout(r, 2500));
+      Promise.race([Promise.all([fontIn, loaded]).then(settled), cap]).catch(() => {}).then(() => lt.play());
+      lt.to(st, { trace: 1, duration: 1.1, ease: "power2.inOut" })
         .to(st, { fill: 1, duration: 0.5, ease: "power1.inOut" }) // the page fills the outline
         // st.p is the zoom exponent: equal time = equal zoom factor, so it never lurches at the end
         .to(st, { p: 1, duration: 2.6, ease: "sine.inOut" }, "-=0.15")

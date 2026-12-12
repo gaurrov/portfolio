@@ -766,12 +766,10 @@ ul, ol { padding: 0; list-style: none; }
 .loader { display: none; }
 .js-motion:not(.intro-seen) .loader {
   position: fixed; inset: 0; z-index: 90;
-  display: grid; place-items: center; align-content: center; gap: 1.25rem;
+  display: block;
   background: var(--midnight); color: var(--sun);
 }
 .loader-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-.loader-bar { position: relative; transform: translateY(clamp(3.5rem, 8vw, 5rem)); width: min(12rem, 40vw); height: 3px; background: rgba(234, 246, 253, .18); overflow: hidden; border-radius: 3px; }
-.loader-bar i { display: block; height: 100%; width: 100%; background: var(--sun); transform-origin: 0 50%; transform: scaleX(0); }
 .js-motion .hero-photo { opacity: 0; transform: translateY(28px) rotate(2deg); }
 .heatmap i { transition: opacity .35s, transform .35s var(--ease), background-color .35s; }
 .cp-stage.is-scrubbed .heatmap i:not(.pad):not(.on) { opacity: .12; transform: scale(.55); }
