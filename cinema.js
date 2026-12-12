@@ -58,6 +58,53 @@
     return out;
   }
 
+  /* Draws the loader on a 2D canvas: a midnight sheet with GSN cut out of it, zoomed by 80^p, tilted left 10p degrees and outlined in sun
+     around the middle of the word (the S's middle bar). A canvas repaint is far cheaper than an SVG mask. */
+  function gsnCutout(loader) {
+    const cv = loader.querySelector(".loader-canvas"), ctx = cv.getContext("2d");
+    const css = getComputedStyle(document.documentElement), v = (n) => css.getPropertyValue(n).trim();
+    const midnight = v("--midnight"), sun = v("--sun"), family = v("--display");
+    loader.style.background = "none";
+    loader.querySelector(".loader-mark").remove();
+    return ({ mark, p, sheet }) => {
+      const w = innerWidth, h = innerHeight, dpr = Math.min(devicePixelRatio || 1, 2);
+      if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
+        cv.width = Math.round(w * dpr);
+        cv.height = Math.round(h * dpr);
+      }
+      const size = Math.min(96, Math.max(48, w * 0.09)); // same clamp as the old .loader-mark
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+      ctx.globalAlpha = sheet;
+      ctx.fillStyle = midnight;
+      ctx.fillRect(0, 0, w, h);
+      ctx.font = `${size}px ${family}`;
+      ctx.letterSpacing = `${size * 0.04}px`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "alphabetic";
+      const m = ctx.measureText("GSN");
+      ctx.translate(w / 2, h / 2);
+      const z = 80 ** p;
+      ctx.rotate((-10 * p * Math.PI) / 180); // negative = counter-clockwise, tilting left
+      ctx.scale(z, z);
+      const y = (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2; // centre the ink, not the em box
+      ctx.globalCompositeOperation = "destination-out";
+      ctx.globalAlpha = 1;
+      ctx.fillText("GSN", 0, y);
+      ctx.globalCompositeOperation = "source-over";
+      ctx.globalAlpha = sheet;
+      ctx.strokeStyle = sun;
+      ctx.lineWidth = 2.5 / z; // constant on-screen width however far it zooms
+      ctx.lineJoin = "round";
+      ctx.strokeText("GSN", 0, y);
+      if (mark > 0) {
+        ctx.globalAlpha = mark * sheet;
+        ctx.fillStyle = sun;
+        ctx.fillText("GSN", 0, y);
+      }
+    };
+  }
+
   /* 00 Intro: loader wipes away, the name assembles out of the liquid */
   function intro(lenis) {
     const root = document.documentElement;
@@ -71,20 +118,28 @@
     const tl = gsap.timeline({ defaults: { ease: "expo.out" } });
     if (!seen && loader) {
       if (lenis) lenis.stop();
-      gsap.set(loader, { clipPath: "inset(0% 0% 0% 0%)" });
-      tl.to(".loader-bar i", { scaleX: 1, duration: 0.7, ease: "power2.inOut" })
-        .to(".loader-mark", { yPercent: -30, opacity: 0, duration: 0.35, ease: "power2.in" }, "-=0.1")
-        .to(loader, { clipPath: "inset(0% 0% 100% 0%)", duration: 0.65, ease: "power4.inOut" }, "-=0.15")
+      const draw = gsnCutout(loader), st = { mark: 1, p: 0, sheet: 1 };
+      const tick = () => draw(st);
+      gsap.ticker.add(tick);
+      tick(); // paint now: gsnCutout already dropped the CSS background
+      tl.to(".loader-bar i", { scaleX: 1, duration: 0.9, ease: "power2.inOut" })
+        .to(".loader-bar", { opacity: 0, duration: 0.3, ease: "power1.out" })
+        .to(st, { mark: 0, duration: 0.5, ease: "power1.inOut" }, "<") // letters turn into windows onto the page
+        // st.p is the zoom exponent: equal time = equal zoom factor, so it never lurches at the end
+        .to(st, { p: 1, duration: 2.6, ease: "sine.inOut" }, "-=0.15")
+        // by now the S's middle bar fills the screen; the fade only hides a sliver on very wide screens
+        .to(st, { sheet: 0, duration: 0.45, ease: "power1.in" }, "-=0.45")
         .add(() => {
+          gsap.ticker.remove(tick);
           loader.remove();
           if (lenis) lenis.start();
           if (window.Liquid) window.Liquid.splash(innerWidth * 0.3, innerHeight * 0.42, 1);
-        }, "-=0.3");
+        });
     } else if (loader) {
       loader.remove();
     }
 
-    const at = seen ? 0.1 : "-=0.35";
+    const at = seen ? 0.1 : 0; // assemble under the sheet, so the GSN windows open onto a settled page
     // y: 0 matters: GSAP reads the CSS translateY(110%) as a pixel y that yPercent alone would leave behind
     tl.fromTo(letters, { y: 0, yPercent: 110, rotate: 8 }, { y: 0, yPercent: 0, rotate: 0, duration: 1.1, stagger: 0.035 }, at)
       .to(".hero-hello", { opacity: 1, y: 0, duration: 0.9 }, "<")
