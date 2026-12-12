@@ -58,21 +58,20 @@
     return out;
   }
 
-  /* Draws the loader on a 2D canvas: a midnight sheet with GSN cut out of it, zoomed by 80^p, tilted left 10p degrees and outlined in sun
+  /* Draws the loader on a 2D canvas: a midnight sheet with GSN cut out of it, zoomed by 80^p, tilted left 10p degrees and outlined in sun; trace draws the outline, fill opens the letters onto the page
      around the middle of the word (the S's middle bar). A canvas repaint is far cheaper than an SVG mask. */
   function gsnCutout(loader) {
     const cv = loader.querySelector(".loader-canvas"), ctx = cv.getContext("2d");
     const css = getComputedStyle(document.documentElement), v = (n) => css.getPropertyValue(n).trim();
     const midnight = v("--midnight"), sun = v("--sun"), family = v("--display");
     loader.style.background = "none";
-    loader.querySelector(".loader-mark").remove();
-    return ({ mark, p, sheet }) => {
+    return ({ trace, fill, p, sheet }) => {
       const w = innerWidth, h = innerHeight, dpr = Math.min(devicePixelRatio || 1, 2);
       if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
         cv.width = Math.round(w * dpr);
         cv.height = Math.round(h * dpr);
       }
-      const size = Math.min(96, Math.max(48, w * 0.09)); // same clamp as the old .loader-mark
+      const size = Math.min(96, Math.max(48, w * 0.09)); // 3rem-6rem, scaling with width
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, w, h);
       ctx.globalAlpha = sheet;
@@ -88,20 +87,21 @@
       ctx.rotate((-10 * p * Math.PI) / 180); // negative = counter-clockwise, tilting left
       ctx.scale(z, z);
       const y = (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2; // centre the ink, not the em box
-      ctx.globalCompositeOperation = "destination-out";
-      ctx.globalAlpha = 1;
-      ctx.fillText("GSN", 0, y);
-      ctx.globalCompositeOperation = "source-over";
+      if (fill > 0) {
+        ctx.globalCompositeOperation = "destination-out";
+        ctx.globalAlpha = fill;
+        ctx.fillText("GSN", 0, y);
+        ctx.globalCompositeOperation = "source-over";
+      }
+      // the outline draws itself: one dash as long as the longest letter contour, slid into view (each letter restarts it)
+      const dash = size * 6;
+      ctx.setLineDash(trace < 1 ? [dash, dash] : []);
+      ctx.lineDashOffset = dash * (1 - trace);
       ctx.globalAlpha = sheet;
       ctx.strokeStyle = sun;
       ctx.lineWidth = 2.5 / z; // constant on-screen width however far it zooms
       ctx.lineJoin = "round";
       ctx.strokeText("GSN", 0, y);
-      if (mark > 0) {
-        ctx.globalAlpha = mark * sheet;
-        ctx.fillStyle = sun;
-        ctx.fillText("GSN", 0, y);
-      }
     };
   }
 
@@ -118,13 +118,14 @@
     const tl = gsap.timeline({ defaults: { ease: "expo.out" } });
     if (!seen && loader) {
       if (lenis) lenis.stop();
-      const draw = gsnCutout(loader), st = { mark: 1, p: 0, sheet: 1 };
+      const draw = gsnCutout(loader), st = { trace: 0, fill: 0, p: 0, sheet: 1 };
       const tick = () => draw(st);
       gsap.ticker.add(tick);
       tick(); // paint now: gsnCutout already dropped the CSS background
       tl.to(".loader-bar i", { scaleX: 1, duration: 0.9, ease: "power2.inOut" })
         .to(".loader-bar", { opacity: 0, duration: 0.3, ease: "power1.out" })
-        .to(st, { mark: 0, duration: 0.5, ease: "power1.inOut" }, "<") // letters turn into windows onto the page
+        .to(st, { trace: 1, duration: 1.1, ease: "power2.inOut" }, "<")
+        .to(st, { fill: 1, duration: 0.5, ease: "power1.inOut" }) // the page fills the outline
         // st.p is the zoom exponent: equal time = equal zoom factor, so it never lurches at the end
         .to(st, { p: 1, duration: 2.6, ease: "sine.inOut" }, "-=0.15")
         // by now the S's middle bar fills the screen; the fade only hides a sliver on very wide screens
