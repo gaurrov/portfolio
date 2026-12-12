@@ -1287,13 +1287,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://github.com/gaurrov/meshery"
    },
    {
-    "text": "Starred im-shafiqurrehman/High-Value-Open-Source-Programs",
-    "kind": "star",
-    "date": "2026-11-11",
-    "times": 1,
-    "url": "https://github.com/im-shafiqurrehman/High-Value-Open-Source-Programs"
-   },
-   {
     "text": "Pushed to gaurrov/HOPE_website",
     "kind": "push",
     "date": "2026-11-11",
@@ -1307,7 +1300,7 @@ window.PORTFOLIO_DATA = {
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
     "stars": 0,
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-12",
     "description": ""
    },
    {
