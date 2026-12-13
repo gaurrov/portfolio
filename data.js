@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 86693,
   "solved": {
-   "All": 747,
+   "All": 748,
    "Easy": 354,
-   "Medium": 335,
+   "Medium": 336,
    "Hard": 58
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 245,
   "activeDays": 314,
-  "submissionsLastYear": 1156,
+  "submissionsLastYear": 1158,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -329,7 +329,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-10": 4,
    "2026-12-11": 8,
    "2026-12-12": 1,
-   "2026-12-13": 2,
+   "2026-12-13": 4,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -395,7 +395,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 650
+    "count": 651
    },
    {
     "name": "Python",
@@ -466,6 +466,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Number of Ways to Arrive at Destination",
+    "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+    "date": "2026-12-13",
+    "lang": "java"
+   },
+   {
     "title": "Replace All Digits with Characters",
     "url": "https://leetcode.com/problems/replace-all-digits-with-characters/",
     "date": "2026-12-13",
@@ -528,12 +534,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Is Graph Bipartite?",
     "url": "https://leetcode.com/problems/is-graph-bipartite/",
-    "date": "2026-12-09",
-    "lang": "java"
-   },
-   {
-    "title": "Match Substring After Replacement",
-    "url": "https://leetcode.com/problems/match-substring-after-replacement/",
     "date": "2026-12-09",
     "lang": "java"
    }
