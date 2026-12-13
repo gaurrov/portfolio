@@ -1205,6 +1205,13 @@ window.PORTFOLIO_DATA = {
     "url": "https://github.com/gaurrov/portfolio"
    },
    {
+    "text": "Pushed to gaurrov/WASP",
+    "kind": "push",
+    "date": "2026-12-11",
+    "times": 1,
+    "url": "https://github.com/gaurrov/WASP"
+   },
+   {
     "text": "Merged a pull request in gaurrov/WASP",
     "kind": "pr",
     "date": "2026-12-11",
@@ -1287,13 +1294,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-11-14",
     "times": 2,
     "url": "https://github.com/gaurrov/meshery"
-   },
-   {
-    "text": "Pushed to gaurrov/HOPE_website",
-    "kind": "push",
-    "date": "2026-11-11",
-    "times": 2,
-    "url": "https://github.com/gaurrov/HOPE_website"
    }
   ],
   "recentRepos": [
