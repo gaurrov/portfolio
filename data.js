@@ -6,20 +6,20 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 86952,
   "solved": {
-   "All": 746,
-   "Easy": 353,
+   "All": 747,
+   "Easy": 354,
    "Medium": 335,
    "Hard": 58
   },
   "totals": {
-   "All": 4138,
-   "Easy": 979,
-   "Medium": 2160,
-   "Hard": 999
+   "All": 4142,
+   "Easy": 980,
+   "Medium": 2162,
+   "Hard": 1000
   },
-  "streak": 244,
-  "activeDays": 313,
-  "submissionsLastYear": 1154,
+  "streak": 245,
+  "activeDays": 314,
+  "submissionsLastYear": 1156,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -329,6 +329,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-10": 4,
    "2026-12-11": 8,
    "2026-12-12": 1,
+   "2026-12-13": 2,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -394,7 +395,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 649
+    "count": 650
    },
    {
     "name": "Python",
@@ -459,11 +460,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 38,
+    "progress": 41,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Replace All Digits with Characters",
+    "url": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+    "date": "2026-12-13",
+    "lang": "java"
+   },
    {
     "title": "Maximum Product of Three Elements After One Replacement",
     "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
@@ -529,12 +536,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://leetcode.com/problems/match-substring-after-replacement/",
     "date": "2026-12-09",
     "lang": "java"
-   },
-   {
-    "title": "Find Followers Count",
-    "url": "https://leetcode.com/problems/find-followers-count/",
-    "date": "2026-12-09",
-    "lang": "mysql"
    }
   ]
  },
