@@ -1198,6 +1198,13 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 18,
   "activity": [
    {
+    "text": "Pushed to gaurrov/gaurrov",
+    "kind": "push",
+    "date": "2026-12-13",
+    "times": 1,
+    "url": "https://github.com/gaurrov/gaurrov"
+   },
+   {
     "text": "Pushed to gaurrov/portfolio",
     "kind": "push",
     "date": "2026-12-12",
@@ -1287,13 +1294,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-11-16",
     "times": 1,
     "url": "https://github.com/gaurrov/portfolio"
-   },
-   {
-    "text": "Pushed to gaurrov/meshery",
-    "kind": "push",
-    "date": "2026-11-14",
-    "times": 2,
-    "url": "https://github.com/gaurrov/meshery"
    }
   ],
   "recentRepos": [
