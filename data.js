@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 86426,
   "solved": {
-   "All": 748,
+   "All": 749,
    "Easy": 354,
-   "Medium": 336,
+   "Medium": 337,
    "Hard": 58
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2162,
    "Hard": 1000
   },
-  "streak": 245,
-  "activeDays": 314,
-  "submissionsLastYear": 1158,
+  "streak": 246,
+  "activeDays": 315,
+  "submissionsLastYear": 1160,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -330,6 +330,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-11": 8,
    "2026-12-12": 1,
    "2026-12-13": 4,
+   "2026-12-14": 2,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -395,7 +396,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 651
+    "count": 652
    },
    {
     "name": "Python",
@@ -466,6 +467,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+    "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+    "date": "2026-12-14",
+    "lang": "java"
+   },
+   {
     "title": "Number of Ways to Arrive at Destination",
     "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
     "date": "2026-12-13",
@@ -530,12 +537,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://leetcode.com/problems/find-customer-referee/",
     "date": "2026-12-09",
     "lang": "mysql"
-   },
-   {
-    "title": "Is Graph Bipartite?",
-    "url": "https://leetcode.com/problems/is-graph-bipartite/",
-    "date": "2026-12-09",
-    "lang": "java"
    }
   ]
  },
