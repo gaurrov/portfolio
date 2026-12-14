@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 86426,
   "solved": {
-   "All": 749,
+   "All": 750,
    "Easy": 354,
    "Medium": 337,
-   "Hard": 58
+   "Hard": 59
   },
   "totals": {
    "All": 4142,
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 246,
   "activeDays": 315,
-  "submissionsLastYear": 1160,
+  "submissionsLastYear": 1161,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -330,7 +330,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-11": 8,
    "2026-12-12": 1,
    "2026-12-13": 4,
-   "2026-12-14": 2,
+   "2026-12-14": 3,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -396,7 +396,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 652
+    "count": 653
    },
    {
     "name": "Python",
@@ -461,11 +461,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 41,
+    "progress": 45,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Count Fertile Pyramids in a Land",
+    "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+    "date": "2026-12-14",
+    "lang": "java"
+   },
    {
     "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
     "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
@@ -529,12 +535,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Triangle Judgement",
     "url": "https://leetcode.com/problems/triangle-judgement/",
-    "date": "2026-12-09",
-    "lang": "mysql"
-   },
-   {
-    "title": "Find Customer Referee",
-    "url": "https://leetcode.com/problems/find-customer-referee/",
     "date": "2026-12-09",
     "lang": "mysql"
    }
