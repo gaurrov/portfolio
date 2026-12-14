@@ -1300,16 +1300,16 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "Daily_Task_Automator",
-    "url": "https://github.com/gaurrov/Daily_Task_Automator",
+    "name": "portfolio",
+    "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-14",
     "description": ""
    },
    {
-    "name": "portfolio",
-    "url": "https://github.com/gaurrov/portfolio",
+    "name": "Daily_Task_Automator",
+    "url": "https://github.com/gaurrov/Daily_Task_Automator",
     "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-14",
