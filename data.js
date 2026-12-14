@@ -822,13 +822,13 @@ window.PORTFOLIO_DATA = {
  "github": {
   "handle": "gaurrov",
   "url": "https://github.com/gaurrov",
-  "publicRepos": 47,
-  "ownRepos": 32,
+  "publicRepos": 48,
+  "ownRepos": 33,
   "forks": 15,
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 617,
+  "contributionsLastYear": 619,
   "contributionLevels": {
    "2025-12-14": 0,
    "2025-12-21": 0,
@@ -935,7 +935,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-23": 0,
    "2026-11-30": 0,
    "2026-12-07": 0,
-   "2026-12-14": 0,
+   "2026-12-14": 1,
    "2025-12-16": 0,
    "2025-12-23": 0,
    "2025-12-30": 0,
@@ -1203,7 +1203,7 @@ window.PORTFOLIO_DATA = {
     "text": "Pushed to gaurrov/gaurrov",
     "kind": "push",
     "date": "2026-12-13",
-    "times": 2,
+    "times": 3,
     "url": "https://github.com/gaurrov/gaurrov"
    },
    {
@@ -1300,6 +1300,14 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
+    "name": "Daily_Task_Automator",
+    "url": "https://github.com/gaurrov/Daily_Task_Automator",
+    "language": "JavaScript",
+    "stars": 0,
+    "pushed": "2026-12-14",
+    "description": ""
+   },
+   {
     "name": "portfolio",
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
@@ -1338,14 +1346,6 @@ window.PORTFOLIO_DATA = {
     "stars": 0,
     "pushed": "2026-11-03",
     "description": ""
-   },
-   {
-    "name": "VK-Tasks-AI-1",
-    "url": "https://github.com/gaurrov/VK-Tasks-AI-1",
-    "language": "Python",
-    "stars": 0,
-    "pushed": "2026-11-03",
-    "description": ""
    }
   ],
   "languages": [
@@ -1355,7 +1355,7 @@ window.PORTFOLIO_DATA = {
    },
    {
     "name": "JavaScript",
-    "repos": 4
+    "repos": 5
    },
    {
     "name": "Jupyter Notebook",
