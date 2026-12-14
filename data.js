@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 246,
   "activeDays": 315,
-  "submissionsLastYear": 1162,
+  "submissionsLastYear": 1163,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -330,7 +330,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-11": 8,
    "2026-12-12": 1,
    "2026-12-13": 4,
-   "2026-12-14": 4,
+   "2026-12-14": 5,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -467,6 +467,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Swim in Rising Water",
+    "url": "https://leetcode.com/problems/swim-in-rising-water/",
+    "date": "2026-12-14",
+    "lang": "java"
+   },
+   {
     "title": "Network Delay Time",
     "url": "https://leetcode.com/problems/network-delay-time/",
     "date": "2026-12-14",
@@ -529,12 +535,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Permutations",
     "url": "https://leetcode.com/problems/permutations/",
-    "date": "2026-12-10",
-    "lang": "java"
-   },
-   {
-    "title": "Replace Elements in an Array",
-    "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
     "date": "2026-12-10",
     "lang": "java"
    }
