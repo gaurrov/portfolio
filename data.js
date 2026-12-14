@@ -731,19 +731,19 @@ window.PORTFOLIO_DATA = {
  "atcoder": {
   "handle": "gaurrov",
   "url": "https://atcoder.jp/users/gaurrov",
-  "rating": 956,
-  "highest": 983,
+  "rating": 965,
+  "highest": 993,
   "contests": 8,
   "solved": 44,
   "history": [
-   209,
-   587,
-   706,
-   770,
-   918,
-   960,
-   983,
-   956
+   216,
+   599,
+   716,
+   780,
+   929,
+   971,
+   993,
+   965
   ],
   "contestHistory": [
    {
@@ -751,63 +751,63 @@ window.PORTFOLIO_DATA = {
     "date": "2026-08-22",
     "rank": 2118,
     "old": 0,
-    "rating": 209,
+    "rating": 216,
     "url": "https://atcoder.jp/contests/abc472/standings"
    },
    {
     "name": "AtCoder Beginner Contest 473",
     "date": "2026-08-29",
     "rank": 2244,
-    "old": 209,
-    "rating": 587,
+    "old": 216,
+    "rating": 599,
     "url": "https://atcoder.jp/contests/abc473/standings"
    },
    {
     "name": "AtCoder Beginner Contest 474",
     "date": "2026-09-06",
-    "rank": 2008,
-    "old": 587,
-    "rating": 706,
+    "rank": 2003,
+    "old": 599,
+    "rating": 716,
     "url": "https://atcoder.jp/contests/abc474/standings"
    },
    {
     "name": "AtCoder Beginner Contest 475",
     "date": "2026-09-12",
     "rank": 3640,
-    "old": 706,
-    "rating": 770,
+    "old": 716,
+    "rating": 780,
     "url": "https://atcoder.jp/contests/abc475/standings"
    },
    {
     "name": "SMBC Programming Contest #2 (AtCoder Beginner Contest 481）",
     "date": "2026-10-24",
     "rank": 1369,
-    "old": 770,
-    "rating": 918,
+    "old": 780,
+    "rating": 929,
     "url": "https://atcoder.jp/contests/abc481/standings"
    },
    {
     "name": "AtCoder Beginner Contest 482",
     "date": "2026-10-31",
-    "rank": 1871,
-    "old": 918,
-    "rating": 960,
+    "rank": 1868,
+    "old": 929,
+    "rating": 971,
     "url": "https://atcoder.jp/contests/abc482/standings"
    },
    {
     "name": "AtCoder Beginner Contest 484",
     "date": "2026-11-14",
     "rank": 2891,
-    "old": 960,
-    "rating": 983,
+    "old": 971,
+    "rating": 993,
     "url": "https://atcoder.jp/contests/abc484/standings"
    },
    {
     "name": "AtCoder Beginner Contest 487",
     "date": "2026-12-05",
     "rank": 4344,
-    "old": 983,
-    "rating": 956,
+    "old": 993,
+    "rating": 965,
     "url": "https://atcoder.jp/contests/abc487/standings"
    }
   ]
