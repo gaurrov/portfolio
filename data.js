@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 86426,
   "solved": {
-   "All": 750,
+   "All": 751,
    "Easy": 354,
-   "Medium": 337,
+   "Medium": 338,
    "Hard": 59
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 246,
   "activeDays": 315,
-  "submissionsLastYear": 1161,
+  "submissionsLastYear": 1162,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -330,7 +330,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-11": 8,
    "2026-12-12": 1,
    "2026-12-13": 4,
-   "2026-12-14": 3,
+   "2026-12-14": 4,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -396,7 +396,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 653
+    "count": 654
    },
    {
     "name": "Python",
@@ -467,6 +467,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Network Delay Time",
+    "url": "https://leetcode.com/problems/network-delay-time/",
+    "date": "2026-12-14",
+    "lang": "java"
+   },
+   {
     "title": "Count Fertile Pyramids in a Land",
     "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
     "date": "2026-12-14",
@@ -531,12 +537,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
     "date": "2026-12-10",
     "lang": "java"
-   },
-   {
-    "title": "Triangle Judgement",
-    "url": "https://leetcode.com/problems/triangle-judgement/",
-    "date": "2026-12-09",
-    "lang": "mysql"
    }
   ]
  },
