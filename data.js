@@ -548,10 +548,10 @@ window.PORTFOLIO_DATA = {
   "maxRating": 1246,
   "rank": "pupil",
   "maxRank": "pupil",
-  "solved": 57,
-  "submissions": 96,
+  "solved": 58,
+  "submissions": 97,
   "calendar": {
-   "2026-12-15": 1,
+   "2026-12-15": 2,
    "2026-09-12": 3,
    "2026-09-10": 1,
    "2026-09-08": 5,
@@ -824,13 +824,13 @@ window.PORTFOLIO_DATA = {
  "github": {
   "handle": "gaurrov",
   "url": "https://github.com/gaurrov",
-  "publicRepos": 48,
+  "publicRepos": 49,
   "ownRepos": 33,
-  "forks": 15,
+  "forks": 16,
   "followers": 3,
   "stars": 5,
   "since": "2024",
-  "contributionsLastYear": 621,
+  "contributionsLastYear": 622,
   "contributionLevels": {
    "2025-12-14": 0,
    "2025-12-21": 0,
@@ -1203,6 +1203,20 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 18,
   "activity": [
    {
+    "text": "Forked darshi1337/apogee",
+    "kind": "fork",
+    "date": "2026-12-15",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
+    "text": "Commented on “[bug] Remote suggestion failure before context setup leaves the prompt spinner waiting” in darshi1337/apogee",
+    "kind": "comment",
+    "date": "2026-12-15",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
     "text": "Pushed to gaurrov/Daily_Task_Automator",
     "kind": "push",
     "date": "2026-12-14",
@@ -1285,20 +1299,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-12-09",
     "times": 1,
     "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Pushed to gaurrov/HOPE_website",
-    "kind": "push",
-    "date": "2026-12-08",
-    "times": 1,
-    "url": "https://github.com/gaurrov/HOPE_website"
-   },
-   {
-    "text": "Pushed to gaurrov/HOPE_website",
-    "kind": "push",
-    "date": "2026-12-07",
-    "times": 1,
-    "url": "https://github.com/gaurrov/HOPE_website"
    }
   ],
   "recentRepos": [
