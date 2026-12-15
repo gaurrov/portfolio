@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 86426,
   "solved": {
-   "All": 751,
+   "All": 752,
    "Easy": 354,
-   "Medium": 338,
+   "Medium": 339,
    "Hard": 59
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2162,
    "Hard": 1000
   },
-  "streak": 246,
-  "activeDays": 315,
-  "submissionsLastYear": 1163,
+  "streak": 247,
+  "activeDays": 316,
+  "submissionsLastYear": 1164,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -331,6 +331,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-12": 1,
    "2026-12-13": 4,
    "2026-12-14": 5,
+   "2026-12-15": 1,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -396,7 +397,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 654
+    "count": 655
    },
    {
     "name": "Python",
@@ -461,11 +462,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 45,
+    "progress": 48,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Find All Groups of Farmland",
+    "url": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+    "date": "2026-12-15",
+    "lang": "java"
+   },
    {
     "title": "Swim in Rising Water",
     "url": "https://leetcode.com/problems/swim-in-rising-water/",
@@ -529,12 +536,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Path With Minimum Effort",
     "url": "https://leetcode.com/problems/path-with-minimum-effort/",
-    "date": "2026-12-10",
-    "lang": "java"
-   },
-   {
-    "title": "Permutations",
-    "url": "https://leetcode.com/problems/permutations/",
     "date": "2026-12-10",
     "lang": "java"
    }
