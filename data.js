@@ -4,7 +4,7 @@ window.PORTFOLIO_DATA = {
  "leetcode": {
   "handle": "Gaurrov",
   "url": "https://leetcode.com/u/Gaurrov/",
-  "ranking": 86426,
+  "ranking": 85182,
   "solved": {
    "All": 752,
    "Easy": 354,
@@ -1202,6 +1202,13 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 18,
   "activity": [
    {
+    "text": "Pushed to gaurrov/Daily_Task_Automator",
+    "kind": "push",
+    "date": "2026-12-14",
+    "times": 1,
+    "url": "https://github.com/gaurrov/Daily_Task_Automator"
+   },
+   {
     "text": "Pushed to gaurrov/gaurrov",
     "kind": "push",
     "date": "2026-12-13",
@@ -1291,13 +1298,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-12-07",
     "times": 1,
     "url": "https://github.com/gaurrov/HOPE_website"
-   },
-   {
-    "text": "Pushed to gaurrov/portfolio",
-    "kind": "push",
-    "date": "2026-11-16",
-    "times": 1,
-    "url": "https://github.com/gaurrov/portfolio"
    }
   ],
   "recentRepos": [
