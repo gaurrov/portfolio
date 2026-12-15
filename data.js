@@ -827,8 +827,8 @@ window.PORTFOLIO_DATA = {
   "publicRepos": 49,
   "ownRepos": 33,
   "forks": 16,
-  "followers": 3,
-  "stars": 5,
+  "followers": 4,
+  "stars": 6,
   "since": "2024",
   "contributionsLastYear": 622,
   "contributionLevels": {
