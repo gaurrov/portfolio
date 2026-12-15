@@ -544,7 +544,7 @@ window.PORTFOLIO_DATA = {
  "codeforces": {
   "handle": "gaurrov2007",
   "url": "https://codeforces.com/profile/gaurrov2007",
-  "rating": 1246,
+  "rating": 1217,
   "maxRating": 1246,
   "rank": "pupil",
   "maxRank": "pupil",
@@ -728,6 +728,14 @@ window.PORTFOLIO_DATA = {
     "rank": 2617,
     "old": 1168,
     "rating": 1246
+   },
+   {
+    "name": "Codeforces Round 1141 (Div. 2)",
+    "id": 2297,
+    "date": "2026-12-15",
+    "rank": 5154,
+    "old": 1246,
+    "rating": 1217
    }
   ]
  },
