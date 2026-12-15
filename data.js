@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 247,
   "activeDays": 316,
-  "submissionsLastYear": 1167,
+  "submissionsLastYear": 1169,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -331,7 +331,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-12": 1,
    "2026-12-13": 4,
    "2026-12-14": 5,
-   "2026-12-15": 4,
+   "2026-12-15": 6,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -468,6 +468,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Word Ladder",
+    "url": "https://leetcode.com/problems/word-ladder/",
+    "date": "2026-12-15",
+    "lang": "java"
+   },
+   {
     "title": "Find Eventual Safe States",
     "url": "https://leetcode.com/problems/find-eventual-safe-states/",
     "date": "2026-12-15",
@@ -532,12 +538,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
     "date": "2026-12-12",
     "lang": "java"
-   },
-   {
-    "title": "Count Primes",
-    "url": "https://leetcode.com/problems/count-primes/",
-    "date": "2026-12-11",
-    "lang": "java"
    }
   ]
  },
@@ -548,9 +548,10 @@ window.PORTFOLIO_DATA = {
   "maxRating": 1246,
   "rank": "pupil",
   "maxRank": "pupil",
-  "solved": 56,
-  "submissions": 95,
+  "solved": 57,
+  "submissions": 96,
   "calendar": {
+   "2026-12-15": 1,
    "2026-09-12": 3,
    "2026-09-10": 1,
    "2026-09-08": 5,
