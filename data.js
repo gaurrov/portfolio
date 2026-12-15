@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 247,
   "activeDays": 316,
-  "submissionsLastYear": 1165,
+  "submissionsLastYear": 1166,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -331,7 +331,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-12": 1,
    "2026-12-13": 4,
    "2026-12-14": 5,
-   "2026-12-15": 2,
+   "2026-12-15": 3,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -468,6 +468,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Course Schedule II",
+    "url": "https://leetcode.com/problems/course-schedule-ii/",
+    "date": "2026-12-15",
+    "lang": "java"
+   },
+   {
     "title": "Course Schedule",
     "url": "https://leetcode.com/problems/course-schedule/",
     "date": "2026-12-15",
@@ -530,12 +536,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Cheapest Flights Within K Stops",
     "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
-    "date": "2026-12-11",
-    "lang": "java"
-   },
-   {
-    "title": "Subsequence After One Replacement",
-    "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
     "date": "2026-12-11",
     "lang": "java"
    }
