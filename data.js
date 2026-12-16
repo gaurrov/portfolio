@@ -4,7 +4,7 @@ window.PORTFOLIO_DATA = {
  "leetcode": {
   "handle": "Gaurrov",
   "url": "https://leetcode.com/u/Gaurrov/",
-  "ranking": 85182,
+  "ranking": 84590,
   "solved": {
    "All": 754,
    "Easy": 354,
@@ -836,7 +836,7 @@ window.PORTFOLIO_DATA = {
   "publicRepos": 49,
   "ownRepos": 33,
   "forks": 16,
-  "followers": 4,
+  "followers": 5,
   "stars": 6,
   "since": "2024",
   "contributionsLastYear": 634,
