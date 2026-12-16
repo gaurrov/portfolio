@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 85182,
   "solved": {
-   "All": 753,
+   "All": 754,
    "Easy": 354,
-   "Medium": 340,
+   "Medium": 341,
    "Hard": 59
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2162,
    "Hard": 1001
   },
-  "streak": 247,
-  "activeDays": 316,
-  "submissionsLastYear": 1169,
+  "streak": 248,
+  "activeDays": 317,
+  "submissionsLastYear": 1171,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -332,6 +332,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-13": 4,
    "2026-12-14": 5,
    "2026-12-15": 6,
+   "2026-12-16": 2,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -397,7 +398,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 656
+    "count": 657
    },
    {
     "name": "Python",
@@ -462,11 +463,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 48,
+    "progress": 51,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+    "date": "2026-12-16",
+    "lang": "java"
+   },
    {
     "title": "Word Ladder",
     "url": "https://leetcode.com/problems/word-ladder/",
@@ -531,12 +538,6 @@ window.PORTFOLIO_DATA = {
     "title": "Replace All Digits with Characters",
     "url": "https://leetcode.com/problems/replace-all-digits-with-characters/",
     "date": "2026-12-13",
-    "lang": "java"
-   },
-   {
-    "title": "Maximum Product of Three Elements After One Replacement",
-    "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
-    "date": "2026-12-12",
     "lang": "java"
    }
   ]
@@ -838,7 +839,7 @@ window.PORTFOLIO_DATA = {
   "followers": 4,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 622,
+  "contributionsLastYear": 623,
   "contributionLevels": {
    "2025-12-14": 0,
    "2025-12-21": 0,
@@ -1051,7 +1052,7 @@ window.PORTFOLIO_DATA = {
    "2026-11-25": 0,
    "2026-12-02": 0,
    "2026-12-09": 3,
-   "2026-12-16": 0,
+   "2026-12-16": 1,
    "2025-12-18": 1,
    "2025-12-25": 0,
    "2026-01-01": 0,
