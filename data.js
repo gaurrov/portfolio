@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 248,
   "activeDays": 317,
-  "submissionsLastYear": 1171,
+  "submissionsLastYear": 1175,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -332,7 +332,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-13": 4,
    "2026-12-14": 5,
    "2026-12-15": 6,
-   "2026-12-16": 2,
+   "2026-12-16": 6,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -839,7 +839,7 @@ window.PORTFOLIO_DATA = {
   "followers": 4,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 623,
+  "contributionsLastYear": 626,
   "contributionLevels": {
    "2025-12-14": 0,
    "2025-12-21": 0,
@@ -1210,8 +1210,43 @@ window.PORTFOLIO_DATA = {
    "2026-12-05": 0,
    "2026-12-12": 1
   },
-  "pullRequestsRecent": 18,
+  "pullRequestsRecent": 19,
   "activity": [
+   {
+    "text": "Merged a pull request in darshi1337/apogee",
+    "kind": "pr",
+    "date": "2026-12-16",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
+    "text": "Commented on “feat: cite seekable timestamps in video answers #442” in darshi1337/apogee",
+    "kind": "comment",
+    "date": "2026-12-16",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
+    "text": "Starred darshi1337/apogee",
+    "kind": "star",
+    "date": "2026-12-16",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
+    "text": "Opened a pull request in darshi1337/apogee",
+    "kind": "pr",
+    "date": "2026-12-16",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
+    "text": "Commented on “[enhancement] Timestamped answers, link hover summaries, auto-summarize, run status events” in darshi1337/apogee",
+    "kind": "comment",
+    "date": "2026-12-16",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
    {
     "text": "Forked darshi1337/apogee",
     "kind": "fork",
@@ -1274,44 +1309,17 @@ window.PORTFOLIO_DATA = {
     "date": "2026-12-10",
     "times": 6,
     "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Merged a pull request in gaurrov/WASP",
-    "kind": "pr",
-    "date": "2026-12-10",
-    "times": 13,
-    "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Opened a pull request in gaurrov/WASP",
-    "kind": "pr",
-    "date": "2026-12-10",
-    "times": 12,
-    "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Opened a pull request in gaurrov/WASP",
-    "kind": "pr",
-    "date": "2026-12-09",
-    "times": 5,
-    "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Merged a pull request in gaurrov/WASP",
-    "kind": "pr",
-    "date": "2026-12-09",
-    "times": 4,
-    "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Pushed to gaurrov/WASP",
-    "kind": "push",
-    "date": "2026-12-09",
-    "times": 1,
-    "url": "https://github.com/gaurrov/WASP"
    }
   ],
   "recentRepos": [
+   {
+    "name": "Memora",
+    "url": "https://github.com/gaurrov/Memora",
+    "language": "Python",
+    "stars": 3,
+    "pushed": "2026-12-16",
+    "description": ""
+   },
    {
     "name": "portfolio",
     "url": "https://github.com/gaurrov/portfolio",
@@ -1350,14 +1358,6 @@ window.PORTFOLIO_DATA = {
     "language": "Python",
     "stars": 0,
     "pushed": "2026-11-12",
-    "description": ""
-   },
-   {
-    "name": "VK-Tasks-AI-2",
-    "url": "https://github.com/gaurrov/VK-Tasks-AI-2",
-    "language": null,
-    "stars": 0,
-    "pushed": "2026-11-03",
     "description": ""
    }
   ],
