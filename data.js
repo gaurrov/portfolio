@@ -839,7 +839,7 @@ window.PORTFOLIO_DATA = {
   "followers": 4,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 626,
+  "contributionsLastYear": 627,
   "contributionLevels": {
    "2025-12-14": 0,
    "2025-12-21": 0,
