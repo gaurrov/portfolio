@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 249,
   "activeDays": 318,
-  "submissionsLastYear": 1178,
+  "submissionsLastYear": 1180,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -333,7 +333,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-14": 5,
    "2026-12-15": 6,
    "2026-12-16": 6,
-   "2026-12-17": 3,
+   "2026-12-17": 5,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -470,6 +470,18 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+    "date": "2026-12-17",
+    "lang": "java"
+   },
+   {
+    "title": "Search Insert Position",
+    "url": "https://leetcode.com/problems/search-insert-position/",
+    "date": "2026-12-17",
+    "lang": "java"
+   },
+   {
     "title": "Longest Arithmetic Sequence After Changing At Most One Element",
     "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
     "date": "2026-12-17",
@@ -527,18 +539,6 @@ window.PORTFOLIO_DATA = {
     "title": "Count Fertile Pyramids in a Land",
     "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
     "date": "2026-12-14",
-    "lang": "java"
-   },
-   {
-    "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
-    "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
-    "date": "2026-12-14",
-    "lang": "java"
-   },
-   {
-    "title": "Number of Ways to Arrive at Destination",
-    "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
-    "date": "2026-12-13",
     "lang": "java"
    }
   ]
@@ -840,7 +840,7 @@ window.PORTFOLIO_DATA = {
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 636,
+  "contributionsLastYear": 639,
   "contributionLevels": {
    "2025-12-14": 0,
    "2025-12-21": 0,
