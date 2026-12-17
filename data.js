@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2162,
    "Hard": 1001
   },
-  "streak": 248,
-  "activeDays": 317,
-  "submissionsLastYear": 1175,
+  "streak": 249,
+  "activeDays": 318,
+  "submissionsLastYear": 1177,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -333,6 +333,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-14": 5,
    "2026-12-15": 6,
    "2026-12-16": 6,
+   "2026-12-17": 2,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
