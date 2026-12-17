@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 249,
   "activeDays": 318,
-  "submissionsLastYear": 1180,
+  "submissionsLastYear": 1181,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -333,7 +333,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-14": 5,
    "2026-12-15": 6,
    "2026-12-16": 6,
-   "2026-12-17": 5,
+   "2026-12-17": 6,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -470,6 +470,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Search in Rotated Sorted Array",
+    "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+    "date": "2026-12-17",
+    "lang": "java"
+   },
+   {
     "title": "Find First and Last Position of Element in Sorted Array",
     "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
     "date": "2026-12-17",
@@ -532,12 +538,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Network Delay Time",
     "url": "https://leetcode.com/problems/network-delay-time/",
-    "date": "2026-12-14",
-    "lang": "java"
-   },
-   {
-    "title": "Count Fertile Pyramids in a Land",
-    "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
     "date": "2026-12-14",
     "lang": "java"
    }
