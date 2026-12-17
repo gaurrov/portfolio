@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 84590,
   "solved": {
-   "All": 754,
+   "All": 755,
    "Easy": 354,
-   "Medium": 341,
+   "Medium": 342,
    "Hard": 59
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 249,
   "activeDays": 318,
-  "submissionsLastYear": 1177,
+  "submissionsLastYear": 1178,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -333,7 +333,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-14": 5,
    "2026-12-15": 6,
    "2026-12-16": 6,
-   "2026-12-17": 2,
+   "2026-12-17": 3,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -399,7 +399,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 657
+    "count": 658
    },
    {
     "name": "Python",
@@ -464,11 +464,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 51,
+    "progress": 54,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+    "date": "2026-12-17",
+    "lang": "java"
+   },
    {
     "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
@@ -532,12 +538,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Number of Ways to Arrive at Destination",
     "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
-    "date": "2026-12-13",
-    "lang": "java"
-   },
-   {
-    "title": "Replace All Digits with Characters",
-    "url": "https://leetcode.com/problems/replace-all-digits-with-characters/",
     "date": "2026-12-13",
     "lang": "java"
    }
