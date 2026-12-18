@@ -841,7 +841,7 @@ window.PORTFOLIO_DATA = {
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 640,
+  "contributionsLastYear": 643,
   "contributionLevels": {
    "2025-12-14": 0,
    "2025-12-21": 0,
@@ -1317,19 +1317,19 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
+    "name": "Memora",
+    "url": "https://github.com/gaurrov/Memora",
+    "language": "Python",
+    "stars": 3,
+    "pushed": "2026-12-18",
+    "description": ""
+   },
+   {
     "name": "portfolio",
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
     "stars": 0,
     "pushed": "2026-12-18",
-    "description": ""
-   },
-   {
-    "name": "Memora",
-    "url": "https://github.com/gaurrov/Memora",
-    "language": "Python",
-    "stars": 3,
-    "pushed": "2026-12-16",
     "description": ""
    },
    {
