@@ -345,7 +345,7 @@ window.PORTFOLIO_DATA = {
    "rating": 1646,
    "globalRanking": 168602,
    "attended": 6,
-   "topPercentage": 19.07
+   "topPercentage": 19.09
   },
   "contestHistory": [
    {
