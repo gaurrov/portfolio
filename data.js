@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 84324,
   "solved": {
-   "All": 755,
+   "All": 756,
    "Easy": 354,
    "Medium": 342,
-   "Hard": 59
+   "Hard": 60
   },
   "totals": {
    "All": 4143,
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2162,
    "Hard": 1001
   },
-  "streak": 249,
-  "activeDays": 318,
-  "submissionsLastYear": 1181,
+  "streak": 250,
+  "activeDays": 319,
+  "submissionsLastYear": 1182,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -334,6 +334,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-15": 6,
    "2026-12-16": 6,
    "2026-12-17": 6,
+   "2026-12-18": 1,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -399,7 +400,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 658
+    "count": 659
    },
    {
     "name": "Python",
@@ -464,11 +465,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 54,
+    "progress": 58,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Minimum Cost to Divide Array Into Subarrays",
+    "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+    "date": "2026-12-18",
+    "lang": "java"
+   },
    {
     "title": "Search in Rotated Sorted Array",
     "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
@@ -532,12 +539,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Swim in Rising Water",
     "url": "https://leetcode.com/problems/swim-in-rising-water/",
-    "date": "2026-12-14",
-    "lang": "java"
-   },
-   {
-    "title": "Network Delay Time",
-    "url": "https://leetcode.com/problems/network-delay-time/",
     "date": "2026-12-14",
     "lang": "java"
    }
