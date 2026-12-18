@@ -1217,6 +1217,13 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 19,
   "activity": [
    {
+    "text": "Pushed to gaurrov/Memora",
+    "kind": "push",
+    "date": "2026-12-18",
+    "times": 1,
+    "url": "https://github.com/gaurrov/Memora"
+   },
+   {
     "text": "Merged a pull request in darshi1337/apogee",
     "kind": "pr",
     "date": "2026-12-16",
@@ -1305,13 +1312,6 @@ window.PORTFOLIO_DATA = {
     "kind": "pr",
     "date": "2026-12-11",
     "times": 1,
-    "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Pushed to gaurrov/WASP",
-    "kind": "push",
-    "date": "2026-12-10",
-    "times": 6,
     "url": "https://github.com/gaurrov/WASP"
    }
   ],
