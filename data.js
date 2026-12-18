@@ -4,7 +4,7 @@ window.PORTFOLIO_DATA = {
  "leetcode": {
   "handle": "Gaurrov",
   "url": "https://leetcode.com/u/Gaurrov/",
-  "ranking": 84324,
+  "ranking": 84052,
   "solved": {
    "All": 756,
    "Easy": 354,
@@ -343,7 +343,7 @@ window.PORTFOLIO_DATA = {
   },
   "contest": {
    "rating": 1646,
-   "globalRanking": 168325,
+   "globalRanking": 168602,
    "attended": 6,
    "topPercentage": 19.07
   },
@@ -841,7 +841,7 @@ window.PORTFOLIO_DATA = {
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 643,
+  "contributionsLastYear": 644,
   "contributionLevels": {
    "2025-12-14": 0,
    "2025-12-21": 0,
@@ -1317,18 +1317,18 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "Memora",
-    "url": "https://github.com/gaurrov/Memora",
-    "language": "Python",
-    "stars": 3,
-    "pushed": "2026-12-18",
-    "description": ""
-   },
-   {
     "name": "portfolio",
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
     "stars": 0,
+    "pushed": "2026-12-18",
+    "description": ""
+   },
+   {
+    "name": "Memora",
+    "url": "https://github.com/gaurrov/Memora",
+    "language": "Python",
+    "stars": 3,
     "pushed": "2026-12-18",
     "description": ""
    },
