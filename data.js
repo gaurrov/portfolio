@@ -6,8 +6,8 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 84052,
   "solved": {
-   "All": 756,
-   "Easy": 354,
+   "All": 757,
+   "Easy": 355,
    "Medium": 342,
    "Hard": 60
   },
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2162,
    "Hard": 1001
   },
-  "streak": 250,
-  "activeDays": 319,
-  "submissionsLastYear": 1183,
+  "streak": 251,
+  "activeDays": 320,
+  "submissionsLastYear": 1185,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -335,6 +335,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-16": 6,
    "2026-12-17": 6,
    "2026-12-18": 2,
+   "2026-12-19": 2,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -400,7 +401,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 659
+    "count": 660
    },
    {
     "name": "Python",
@@ -465,11 +466,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 58,
+    "progress": 61,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Check If String Is a Prefix of Array",
+    "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+    "date": "2026-12-19",
+    "lang": "java"
+   },
    {
     "title": "Minimum Cost to Divide Array Into Subarrays",
     "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
@@ -534,12 +541,6 @@ window.PORTFOLIO_DATA = {
     "title": "Find All Groups of Farmland",
     "url": "https://leetcode.com/problems/find-all-groups-of-farmland/",
     "date": "2026-12-15",
-    "lang": "java"
-   },
-   {
-    "title": "Swim in Rising Water",
-    "url": "https://leetcode.com/problems/swim-in-rising-water/",
-    "date": "2026-12-14",
     "lang": "java"
    }
   ]
@@ -1322,7 +1323,7 @@ window.PORTFOLIO_DATA = {
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
     "stars": 0,
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-19",
     "description": ""
    },
    {
