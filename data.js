@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 83796,
   "solved": {
-   "All": 757,
+   "All": 758,
    "Easy": 355,
    "Medium": 342,
-   "Hard": 60
+   "Hard": 61
   },
   "totals": {
    "All": 4143,
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 251,
   "activeDays": 320,
-  "submissionsLastYear": 1186,
+  "submissionsLastYear": 1187,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -335,7 +335,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-16": 6,
    "2026-12-17": 6,
    "2026-12-18": 2,
-   "2026-12-19": 3,
+   "2026-12-19": 4,
    "2025-12-19": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
@@ -401,7 +401,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 660
+    "count": 661
    },
    {
     "name": "Python",
@@ -472,6 +472,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Word Ladder II",
+    "url": "https://leetcode.com/problems/word-ladder-ii/",
+    "date": "2026-12-19",
+    "lang": "java"
+   },
+   {
     "title": "Check If String Is a Prefix of Array",
     "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
     "date": "2026-12-19",
@@ -534,12 +540,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Course Schedule",
     "url": "https://leetcode.com/problems/course-schedule/",
-    "date": "2026-12-15",
-    "lang": "java"
-   },
-   {
-    "title": "Find All Groups of Farmland",
-    "url": "https://leetcode.com/problems/find-all-groups-of-farmland/",
     "date": "2026-12-15",
     "lang": "java"
    }
