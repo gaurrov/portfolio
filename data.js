@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 83796,
   "solved": {
-   "All": 762,
+   "All": 763,
    "Easy": 356,
-   "Medium": 345,
+   "Medium": 346,
    "Hard": 61
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 252,
   "activeDays": 320,
-  "submissionsLastYear": 1193,
+  "submissionsLastYear": 1195,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -336,7 +336,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-17": 6,
    "2026-12-18": 2,
    "2026-12-19": 4,
-   "2026-12-20": 7,
+   "2026-12-20": 9,
    "2025-12-22": 2,
    "2025-12-23": 7,
    "2025-12-25": 6,
@@ -401,7 +401,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 665
+    "count": 666
    },
    {
     "name": "Python",
@@ -466,11 +466,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 61,
+    "progress": 64,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Sum of Subarray Ranges",
+    "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "date": "2026-12-20",
+    "lang": "java"
+   },
    {
     "title": "Sum of Subarray Minimums",
     "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
@@ -535,12 +541,6 @@ window.PORTFOLIO_DATA = {
     "title": "Longest Arithmetic Sequence After Changing At Most One Element",
     "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
     "date": "2026-12-17",
-    "lang": "java"
-   },
-   {
-    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-    "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
-    "date": "2026-12-16",
     "lang": "java"
    }
   ]
