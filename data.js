@@ -6,20 +6,20 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 83796,
   "solved": {
-   "All": 758,
-   "Easy": 355,
-   "Medium": 342,
+   "All": 761,
+   "Easy": 356,
+   "Medium": 344,
    "Hard": 61
   },
   "totals": {
-   "All": 4147,
-   "Easy": 981,
-   "Medium": 2164,
-   "Hard": 1002
+   "All": 4151,
+   "Easy": 982,
+   "Medium": 2166,
+   "Hard": 1003
   },
-  "streak": 251,
-  "activeDays": 319,
-  "submissionsLastYear": 1186,
+  "streak": 252,
+  "activeDays": 320,
+  "submissionsLastYear": 1191,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -336,6 +336,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-17": 6,
    "2026-12-18": 2,
    "2026-12-19": 4,
+   "2026-12-20": 5,
    "2025-12-22": 2,
    "2025-12-23": 7,
    "2025-12-25": 6,
@@ -400,7 +401,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 661
+    "count": 664
    },
    {
     "name": "Python",
@@ -471,6 +472,24 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Count Good Arrays",
+    "url": "https://leetcode.com/problems/count-good-arrays/",
+    "date": "2026-12-20",
+    "lang": "java"
+   },
+   {
+    "title": "Sum of Subarray Extremum Ratios III",
+    "url": "https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/",
+    "date": "2026-12-20",
+    "lang": "java"
+   },
+   {
+    "title": "Total Character Score",
+    "url": "https://leetcode.com/problems/total-character-score/",
+    "date": "2026-12-20",
+    "lang": "java"
+   },
+   {
     "title": "Word Ladder II",
     "url": "https://leetcode.com/problems/word-ladder-ii/",
     "date": "2026-12-19",
@@ -521,24 +540,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Word Ladder",
     "url": "https://leetcode.com/problems/word-ladder/",
-    "date": "2026-12-15",
-    "lang": "java"
-   },
-   {
-    "title": "Find Eventual Safe States",
-    "url": "https://leetcode.com/problems/find-eventual-safe-states/",
-    "date": "2026-12-15",
-    "lang": "java"
-   },
-   {
-    "title": "Course Schedule II",
-    "url": "https://leetcode.com/problems/course-schedule-ii/",
-    "date": "2026-12-15",
-    "lang": "java"
-   },
-   {
-    "title": "Course Schedule",
-    "url": "https://leetcode.com/problems/course-schedule/",
     "date": "2026-12-15",
     "lang": "java"
    }
