@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 83796,
   "solved": {
-   "All": 761,
+   "All": 762,
    "Easy": 356,
-   "Medium": 344,
+   "Medium": 345,
    "Hard": 61
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 252,
   "activeDays": 320,
-  "submissionsLastYear": 1191,
+  "submissionsLastYear": 1193,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -336,7 +336,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-17": 6,
    "2026-12-18": 2,
    "2026-12-19": 4,
-   "2026-12-20": 5,
+   "2026-12-20": 7,
    "2025-12-22": 2,
    "2025-12-23": 7,
    "2025-12-25": 6,
@@ -401,7 +401,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 664
+    "count": 665
    },
    {
     "name": "Python",
@@ -472,6 +472,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Sum of Subarray Minimums",
+    "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+    "date": "2026-12-20",
+    "lang": "java"
+   },
+   {
     "title": "Count Good Arrays",
     "url": "https://leetcode.com/problems/count-good-arrays/",
     "date": "2026-12-20",
@@ -535,12 +541,6 @@ window.PORTFOLIO_DATA = {
     "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
     "date": "2026-12-16",
-    "lang": "java"
-   },
-   {
-    "title": "Word Ladder",
-    "url": "https://leetcode.com/problems/word-ladder/",
-    "date": "2026-12-15",
     "lang": "java"
    }
   ]
