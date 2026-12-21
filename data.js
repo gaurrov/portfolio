@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 82044,
   "solved": {
-   "All": 763,
+   "All": 764,
    "Easy": 356,
    "Medium": 346,
-   "Hard": 61
+   "Hard": 62
   },
   "totals": {
    "All": 4151,
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2166,
    "Hard": 1003
   },
-  "streak": 252,
-  "activeDays": 320,
-  "submissionsLastYear": 1195,
+  "streak": 253,
+  "activeDays": 321,
+  "submissionsLastYear": 1196,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -337,6 +337,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-18": 2,
    "2026-12-19": 4,
    "2026-12-20": 9,
+   "2026-12-21": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
    "2025-12-25": 6,
@@ -401,7 +402,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 666
+    "count": 667
    },
    {
     "name": "Python",
@@ -466,11 +467,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 64,
+    "progress": 67,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Check if an Original String Exists Given Two Encoded Strings",
+    "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+    "date": "2026-12-21",
+    "lang": "java"
+   },
    {
     "title": "Sum of Subarray Ranges",
     "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
@@ -534,12 +541,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Search Insert Position",
     "url": "https://leetcode.com/problems/search-insert-position/",
-    "date": "2026-12-17",
-    "lang": "java"
-   },
-   {
-    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
-    "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
     "date": "2026-12-17",
     "lang": "java"
    }
