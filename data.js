@@ -844,7 +844,7 @@ window.PORTFOLIO_DATA = {
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 698,
+  "contributionsLastYear": 699,
   "contributionLevels": {
    "2025-12-21": 0,
    "2025-12-28": 0,
@@ -1217,6 +1217,20 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 20,
   "activity": [
    {
+    "text": "Merged a pull request in darshi1337/apogee",
+    "kind": "pr",
+    "date": "2026-12-22",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
+    "text": "Commented on “feat: Summaries expire after 30 days and identical content reuses saved summaries (#862)” in darshi1337/apogee",
+    "kind": "comment",
+    "date": "2026-12-22",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
     "text": "Opened a pull request in darshi1337/apogee",
     "kind": "pr",
     "date": "2026-12-22",
@@ -1299,20 +1313,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-12-13",
     "times": 5,
     "url": "https://github.com/gaurrov/gaurrov"
-   },
-   {
-    "text": "Pushed to gaurrov/portfolio",
-    "kind": "push",
-    "date": "2026-12-12",
-    "times": 2,
-    "url": "https://github.com/gaurrov/portfolio"
-   },
-   {
-    "text": "Pushed to gaurrov/WASP",
-    "kind": "push",
-    "date": "2026-12-11",
-    "times": 1,
-    "url": "https://github.com/gaurrov/WASP"
    }
   ],
   "recentRepos": [
