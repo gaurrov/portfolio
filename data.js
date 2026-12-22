@@ -18,8 +18,8 @@ window.PORTFOLIO_DATA = {
    "Hard": 1004
   },
   "streak": 254,
-  "activeDays": 322,
-  "submissionsLastYear": 1197,
+  "activeDays": 321,
+  "submissionsLastYear": 1195,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -339,7 +339,6 @@ window.PORTFOLIO_DATA = {
    "2026-12-20": 9,
    "2026-12-21": 1,
    "2026-12-22": 1,
-   "2025-12-22": 2,
    "2025-12-23": 7,
    "2025-12-25": 6,
    "2025-12-30": 3
@@ -554,7 +553,7 @@ window.PORTFOLIO_DATA = {
   "maxRating": 1246,
   "rank": "pupil",
   "maxRank": "pupil",
-  "solved": 61,
+  "solved": 60,
   "submissions": 100,
   "calendar": {
    "2026-12-22": 3,
