@@ -6,8 +6,8 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 81803,
   "solved": {
-   "All": 764,
-   "Easy": 356,
+   "All": 765,
+   "Easy": 357,
    "Medium": 346,
    "Hard": 62
   },
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2166,
    "Hard": 1003
   },
-  "streak": 253,
-  "activeDays": 321,
-  "submissionsLastYear": 1196,
+  "streak": 254,
+  "activeDays": 322,
+  "submissionsLastYear": 1197,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -338,6 +338,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-19": 4,
    "2026-12-20": 9,
    "2026-12-21": 1,
+   "2026-12-22": 1,
    "2025-12-22": 2,
    "2025-12-23": 7,
    "2025-12-25": 6,
@@ -402,7 +403,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 667
+    "count": 668
    },
    {
     "name": "Python",
@@ -467,11 +468,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 67,
+    "progress": 70,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Minimum Deletions for At Most K Distinct Characters",
+    "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+    "date": "2026-12-22",
+    "lang": "java"
+   },
    {
     "title": "Check if an Original String Exists Given Two Encoded Strings",
     "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
@@ -535,12 +542,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Find First and Last Position of Element in Sorted Array",
     "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
-    "date": "2026-12-17",
-    "lang": "java"
-   },
-   {
-    "title": "Search Insert Position",
-    "url": "https://leetcode.com/problems/search-insert-position/",
     "date": "2026-12-17",
     "lang": "java"
    }
