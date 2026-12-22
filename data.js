@@ -844,7 +844,7 @@ window.PORTFOLIO_DATA = {
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 697,
+  "contributionsLastYear": 698,
   "contributionLevels": {
    "2025-12-21": 0,
    "2025-12-28": 0,
@@ -1004,7 +1004,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-01": 0,
    "2026-12-08": 0,
    "2026-12-15": 1,
-   "2026-12-22": 0,
+   "2026-12-22": 1,
    "2025-12-24": 0,
    "2025-12-31": 0,
    "2026-01-07": 0,
@@ -1214,8 +1214,22 @@ window.PORTFOLIO_DATA = {
    "2026-12-12": 1,
    "2026-12-19": 0
   },
-  "pullRequestsRecent": 19,
+  "pullRequestsRecent": 20,
   "activity": [
+   {
+    "text": "Opened a pull request in darshi1337/apogee",
+    "kind": "pr",
+    "date": "2026-12-22",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
+   {
+    "text": "Commented on “[enhancement] Add TTL and content-hash reuse to the summary cache” in darshi1337/apogee",
+    "kind": "comment",
+    "date": "2026-12-22",
+    "times": 1,
+    "url": "https://github.com/darshi1337/apogee"
+   },
    {
     "text": "Pushed to gaurrov/Memora",
     "kind": "push",
@@ -1296,20 +1310,6 @@ window.PORTFOLIO_DATA = {
    {
     "text": "Pushed to gaurrov/WASP",
     "kind": "push",
-    "date": "2026-12-11",
-    "times": 1,
-    "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Merged a pull request in gaurrov/WASP",
-    "kind": "pr",
-    "date": "2026-12-11",
-    "times": 1,
-    "url": "https://github.com/gaurrov/WASP"
-   },
-   {
-    "text": "Opened a pull request in gaurrov/WASP",
-    "kind": "pr",
     "date": "2026-12-11",
     "times": 1,
     "url": "https://github.com/gaurrov/WASP"
