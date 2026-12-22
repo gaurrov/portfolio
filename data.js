@@ -549,9 +549,9 @@ window.PORTFOLIO_DATA = {
  "codeforces": {
   "handle": "gaurrov2007",
   "url": "https://codeforces.com/profile/gaurrov2007",
-  "rating": 1217,
+  "rating": 1179,
   "maxRating": 1246,
-  "rank": "pupil",
+  "rank": "newbie",
   "maxRank": "pupil",
   "solved": 61,
   "submissions": 100,
@@ -742,6 +742,14 @@ window.PORTFOLIO_DATA = {
     "rank": 5154,
     "old": 1246,
     "rating": 1217
+   },
+   {
+    "name": "Codeforces Round 1142 (Div. 3)",
+    "id": 2304,
+    "date": "2026-12-22",
+    "rank": 6818,
+    "old": 1217,
+    "rating": 1179
    }
   ]
  },
