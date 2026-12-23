@@ -1326,18 +1326,18 @@ window.PORTFOLIO_DATA = {
   ],
   "recentRepos": [
    {
-    "name": "Memora",
-    "url": "https://github.com/gaurrov/Memora",
-    "language": "Python",
-    "stars": 3,
-    "pushed": "2026-12-23",
-    "description": ""
-   },
-   {
     "name": "portfolio",
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
     "stars": 0,
+    "pushed": "2026-12-23",
+    "description": ""
+   },
+   {
+    "name": "Memora",
+    "url": "https://github.com/gaurrov/Memora",
+    "language": "Python",
+    "stars": 3,
     "pushed": "2026-12-23",
     "description": ""
    },
