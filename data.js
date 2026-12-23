@@ -841,7 +841,7 @@ window.PORTFOLIO_DATA = {
  "codechef": {
   "handle": "gaurrov",
   "url": "https://www.codechef.com/users/gaurrov",
-  "solved": 222,
+  "solved": 223,
   "rating": null
  },
  "github": {
