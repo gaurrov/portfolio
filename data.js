@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 255,
   "activeDays": 322,
-  "submissionsLastYear": 1197,
+  "submissionsLastYear": 1199,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -339,7 +339,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-20": 9,
    "2026-12-21": 1,
    "2026-12-22": 1,
-   "2026-12-23": 2,
+   "2026-12-23": 4,
    "2025-12-23": 7,
    "2025-12-25": 6,
    "2025-12-30": 3
@@ -474,6 +474,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Merge Sorted Array",
+    "url": "https://leetcode.com/problems/merge-sorted-array/",
+    "date": "2026-12-23",
+    "lang": "java"
+   },
+   {
     "title": "Snakes and Ladders",
     "url": "https://leetcode.com/problems/snakes-and-ladders/",
     "date": "2026-12-23",
@@ -537,12 +543,6 @@ window.PORTFOLIO_DATA = {
     "title": "Check If String Is a Prefix of Array",
     "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
     "date": "2026-12-19",
-    "lang": "java"
-   },
-   {
-    "title": "Minimum Cost to Divide Array Into Subarrays",
-    "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
-    "date": "2026-12-18",
     "lang": "java"
    }
   ]
@@ -841,7 +841,7 @@ window.PORTFOLIO_DATA = {
  "codechef": {
   "handle": "gaurrov",
   "url": "https://www.codechef.com/users/gaurrov",
-  "solved": 219,
+  "solved": 222,
   "rating": null
  },
  "github": {
