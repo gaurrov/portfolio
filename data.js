@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 81619,
   "solved": {
-   "All": 766,
+   "All": 767,
    "Easy": 357,
-   "Medium": 346,
+   "Medium": 347,
    "Hard": 63
   },
   "totals": {
@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
   },
   "streak": 255,
   "activeDays": 322,
-  "submissionsLastYear": 1196,
+  "submissionsLastYear": 1197,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -339,7 +339,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-20": 9,
    "2026-12-21": 1,
    "2026-12-22": 1,
-   "2026-12-23": 1,
+   "2026-12-23": 2,
    "2025-12-23": 7,
    "2025-12-25": 6,
    "2025-12-30": 3
@@ -403,7 +403,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 669
+    "count": 670
    },
    {
     "name": "Python",
@@ -474,6 +474,12 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Snakes and Ladders",
+    "url": "https://leetcode.com/problems/snakes-and-ladders/",
+    "date": "2026-12-23",
+    "lang": "java"
+   },
+   {
     "title": "Total Appeal of A String",
     "url": "https://leetcode.com/problems/total-appeal-of-a-string/",
     "date": "2026-12-23",
@@ -537,12 +543,6 @@ window.PORTFOLIO_DATA = {
     "title": "Minimum Cost to Divide Array Into Subarrays",
     "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
     "date": "2026-12-18",
-    "lang": "java"
-   },
-   {
-    "title": "Search in Rotated Sorted Array",
-    "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-    "date": "2026-12-17",
     "lang": "java"
    }
   ]
