@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 81619,
   "solved": {
-   "All": 765,
+   "All": 766,
    "Easy": 357,
    "Medium": 346,
-   "Hard": 62
+   "Hard": 63
   },
   "totals": {
    "All": 4152,
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2166,
    "Hard": 1004
   },
-  "streak": 254,
-  "activeDays": 321,
-  "submissionsLastYear": 1195,
+  "streak": 255,
+  "activeDays": 322,
+  "submissionsLastYear": 1196,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -339,6 +339,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-20": 9,
    "2026-12-21": 1,
    "2026-12-22": 1,
+   "2026-12-23": 1,
    "2025-12-23": 7,
    "2025-12-25": 6,
    "2025-12-30": 3
@@ -402,7 +403,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 668
+    "count": 669
    },
    {
     "name": "Python",
@@ -467,11 +468,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 70,
+    "progress": 74,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Total Appeal of A String",
+    "url": "https://leetcode.com/problems/total-appeal-of-a-string/",
+    "date": "2026-12-23",
+    "lang": "java"
+   },
    {
     "title": "Minimum Deletions for At Most K Distinct Characters",
     "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
@@ -535,12 +542,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Search in Rotated Sorted Array",
     "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-    "date": "2026-12-17",
-    "lang": "java"
-   },
-   {
-    "title": "Find First and Last Position of Element in Sorted Array",
-    "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
     "date": "2026-12-17",
     "lang": "java"
    }
