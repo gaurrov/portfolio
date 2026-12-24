@@ -348,7 +348,7 @@ window.PORTFOLIO_DATA = {
    "rating": 1680,
    "globalRanking": 141015,
    "attended": 7,
-   "topPercentage": 19.09
+   "topPercentage": 15.96
   },
   "contestHistory": [
    {
@@ -396,6 +396,14 @@ window.PORTFOLIO_DATA = {
     "date": "2026-10-18",
     "rating": 1646,
     "rank": 1387,
+    "solved": 3,
+    "of": 4
+   },
+   {
+    "name": "Weekly Contest 533",
+    "date": "2026-12-20",
+    "rating": 1680,
+    "rank": 2682,
     "solved": 3,
     "of": 4
    }
@@ -554,10 +562,10 @@ window.PORTFOLIO_DATA = {
   "maxRating": 1246,
   "rank": "newbie",
   "maxRank": "pupil",
-  "solved": 62,
-  "submissions": 101,
+  "solved": 64,
+  "submissions": 103,
   "calendar": {
-   "2026-12-24": 1,
+   "2026-12-24": 3,
    "2026-12-22": 3,
    "2026-12-15": 2,
    "2026-09-12": 3,
