@@ -847,13 +847,13 @@ window.PORTFOLIO_DATA = {
  "github": {
   "handle": "gaurrov",
   "url": "https://github.com/gaurrov",
-  "publicRepos": 49,
+  "publicRepos": 50,
   "ownRepos": 33,
-  "forks": 16,
+  "forks": 17,
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 703,
+  "contributionsLastYear": 704,
   "contributionLevels": {
    "2025-12-21": 0,
    "2025-12-28": 0,
@@ -1228,6 +1228,20 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 20,
   "activity": [
    {
+    "text": "Forked datazip-inc/olake-go",
+    "kind": "fork",
+    "date": "2026-12-24",
+    "times": 1,
+    "url": "https://github.com/datazip-inc/olake-go"
+   },
+   {
+    "text": "Starred datazip-inc/olake-go",
+    "kind": "star",
+    "date": "2026-12-24",
+    "times": 1,
+    "url": "https://github.com/datazip-inc/olake-go"
+   },
+   {
     "text": "Merged a pull request in darshi1337/apogee",
     "kind": "pr",
     "date": "2026-12-22",
@@ -1310,20 +1324,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-12-15",
     "times": 1,
     "url": "https://github.com/darshi1337/apogee"
-   },
-   {
-    "text": "Pushed to gaurrov/Daily_Task_Automator",
-    "kind": "push",
-    "date": "2026-12-14",
-    "times": 3,
-    "url": "https://github.com/gaurrov/Daily_Task_Automator"
-   },
-   {
-    "text": "Pushed to gaurrov/gaurrov",
-    "kind": "push",
-    "date": "2026-12-13",
-    "times": 5,
-    "url": "https://github.com/gaurrov/gaurrov"
    }
   ],
   "recentRepos": [
