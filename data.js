@@ -554,9 +554,10 @@ window.PORTFOLIO_DATA = {
   "maxRating": 1246,
   "rank": "newbie",
   "maxRank": "pupil",
-  "solved": 61,
-  "submissions": 100,
+  "solved": 62,
+  "submissions": 101,
   "calendar": {
+   "2026-12-24": 1,
    "2026-12-22": 3,
    "2026-12-15": 2,
    "2026-09-12": 3,
