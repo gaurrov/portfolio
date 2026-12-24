@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 81619,
   "solved": {
-   "All": 767,
+   "All": 768,
    "Easy": 357,
-   "Medium": 347,
+   "Medium": 348,
    "Hard": 63
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2166,
    "Hard": 1004
   },
-  "streak": 255,
-  "activeDays": 321,
-  "submissionsLastYear": 1192,
+  "streak": 256,
+  "activeDays": 322,
+  "submissionsLastYear": 1194,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -340,6 +340,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-21": 1,
    "2026-12-22": 1,
    "2026-12-23": 4,
+   "2026-12-24": 2,
    "2025-12-25": 6,
    "2025-12-30": 3
   },
@@ -402,7 +403,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 670
+    "count": 671
    },
    {
     "name": "Python",
@@ -467,11 +468,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 74,
+    "progress": 77,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Bulb Switcher",
+    "url": "https://leetcode.com/problems/bulb-switcher/",
+    "date": "2026-12-24",
+    "lang": "java"
+   },
    {
     "title": "Merge Sorted Array",
     "url": "https://leetcode.com/problems/merge-sorted-array/",
@@ -535,12 +542,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Word Ladder II",
     "url": "https://leetcode.com/problems/word-ladder-ii/",
-    "date": "2026-12-19",
-    "lang": "java"
-   },
-   {
-    "title": "Check If String Is a Prefix of Array",
-    "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
     "date": "2026-12-19",
     "lang": "java"
    }
