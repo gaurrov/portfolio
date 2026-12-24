@@ -345,9 +345,9 @@ window.PORTFOLIO_DATA = {
    "2025-12-30": 3
   },
   "contest": {
-   "rating": 1646,
-   "globalRanking": 168602,
-   "attended": 6,
+   "rating": 1680,
+   "globalRanking": 141015,
+   "attended": 7,
    "topPercentage": 19.09
   },
   "contestHistory": [
