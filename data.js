@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 80884,
   "solved": {
-   "All": 768,
+   "All": 769,
    "Easy": 357,
-   "Medium": 348,
+   "Medium": 349,
    "Hard": 63
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2166,
    "Hard": 1004
   },
-  "streak": 256,
-  "activeDays": 322,
-  "submissionsLastYear": 1194,
+  "streak": 257,
+  "activeDays": 323,
+  "submissionsLastYear": 1195,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -341,6 +341,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-22": 1,
    "2026-12-23": 4,
    "2026-12-24": 2,
+   "2026-12-25": 1,
    "2025-12-25": 6,
    "2025-12-30": 3
   },
@@ -411,7 +412,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 671
+    "count": 672
    },
    {
     "name": "Python",
@@ -476,11 +477,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 77,
+    "progress": 80,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Bulb Switcher II",
+    "url": "https://leetcode.com/problems/bulb-switcher-ii/",
+    "date": "2026-12-25",
+    "lang": "java"
+   },
    {
     "title": "Bulb Switcher",
     "url": "https://leetcode.com/problems/bulb-switcher/",
@@ -545,12 +552,6 @@ window.PORTFOLIO_DATA = {
     "title": "Total Character Score",
     "url": "https://leetcode.com/problems/total-character-score/",
     "date": "2026-12-20",
-    "lang": "java"
-   },
-   {
-    "title": "Word Ladder II",
-    "url": "https://leetcode.com/problems/word-ladder-ii/",
-    "date": "2026-12-19",
     "lang": "java"
    }
   ]
