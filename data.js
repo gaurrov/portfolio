@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2166,
    "Hard": 1004
   },
-  "streak": 257,
-  "activeDays": 322,
-  "submissionsLastYear": 1189,
+  "streak": 258,
+  "activeDays": 323,
+  "submissionsLastYear": 1190,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -342,6 +342,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-23": 4,
    "2026-12-24": 2,
    "2026-12-25": 1,
+   "2026-12-26": 1,
    "2025-12-30": 3
   },
   "contest": {
@@ -476,11 +477,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 80,
+    "progress": 83,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Toggle Light Bulbs",
+    "url": "https://leetcode.com/problems/toggle-light-bulbs/",
+    "date": "2026-12-26",
+    "lang": "java"
+   },
    {
     "title": "Bulb Switcher II",
     "url": "https://leetcode.com/problems/bulb-switcher-ii/",
@@ -544,12 +551,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Sum of Subarray Extremum Ratios III",
     "url": "https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/",
-    "date": "2026-12-20",
-    "lang": "java"
-   },
-   {
-    "title": "Total Character Score",
-    "url": "https://leetcode.com/problems/total-character-score/",
     "date": "2026-12-20",
     "lang": "java"
    }
