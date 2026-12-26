@@ -43,7 +43,7 @@ On the live site this happens automatically: a GitHub Action (`.github/workflows
 
 ## Certifications
 
-Certifications, achievements, open source badges and courses are written directly in `index.html`, in the section marked `CERTIFICATIONS & ACHIEVEMENTS`. Badge images are in `assets/certs/`.
+Certifications, achievements, and open source badges are written directly in `index.html`, in the section marked `CERTIFICATIONS & ACHIEVEMENTS`. Badge images are in `assets/certs/`.
 
 ## Motion
 

@@ -706,13 +706,6 @@ ul, ol { padding: 0; list-style: none; }
 .oss-badge span { color: var(--ink-2); font-size: .95rem; }
 @media (max-width: 900px) { .oss-badges { grid-template-columns: 1fr; } }
 
-.courses { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 2.5rem); margin-top: 1.5rem; }
-.course-group h4 { font-size: .9rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--midnight); margin: 0 0 .75rem; }
-.course-group li { display: flex; flex-direction: column; padding-block: .55rem; border-bottom: 1px solid rgba(11, 27, 46, .25); }
-.course-group li span { color: var(--ink-2); font-size: .93rem; }
-.course-tags { display: flex; flex-wrap: wrap; gap: .45rem; }
-.course-tags li { display: block; padding: .3rem .8rem; border: 1.5px solid var(--midnight); border-radius: 999px; font-size: .92rem; font-weight: 500; }
-@media (max-width: 900px) { .courses { grid-template-columns: 1fr; } }
 
 /* ---------- Skills: GOAT's line-icon list ---------- */
 .skills { border-top: 2px solid var(--midnight); }
