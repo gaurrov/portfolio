@@ -4,7 +4,7 @@ window.PORTFOLIO_DATA = {
  "leetcode": {
   "handle": "Gaurrov",
   "url": "https://leetcode.com/u/Gaurrov/",
-  "ranking": 80618,
+  "ranking": 80404,
   "solved": {
    "All": 770,
    "Easy": 358,
@@ -873,7 +873,7 @@ window.PORTFOLIO_DATA = {
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 705,
+  "contributionsLastYear": 706,
   "contributionLevels": {
    "2025-12-28": 0,
    "2026-01-04": 0,
@@ -927,7 +927,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-06": 1,
    "2026-12-13": 1,
    "2026-12-20": 0,
-   "2026-12-27": 0,
+   "2026-12-27": 1,
    "2025-12-29": 0,
    "2026-01-05": 0,
    "2026-01-12": 0,
