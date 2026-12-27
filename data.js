@@ -6,8 +6,8 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 80618,
   "solved": {
-   "All": 769,
-   "Easy": 357,
+   "All": 770,
+   "Easy": 358,
    "Medium": 349,
    "Hard": 63
   },
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2168,
    "Hard": 1005
   },
-  "streak": 258,
-  "activeDays": 323,
-  "submissionsLastYear": 1190,
+  "streak": 259,
+  "activeDays": 324,
+  "submissionsLastYear": 1191,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -343,6 +343,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-24": 2,
    "2026-12-25": 1,
    "2026-12-26": 1,
+   "2026-12-27": 1,
    "2025-12-30": 3
   },
   "contest": {
@@ -412,7 +413,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 672
+    "count": 673
    },
    {
     "name": "Python",
@@ -477,11 +478,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 83,
+    "progress": 87,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Traffic Signal Color",
+    "url": "https://leetcode.com/problems/traffic-signal-color/",
+    "date": "2026-12-27",
+    "lang": "java"
+   },
    {
     "title": "Toggle Light Bulbs",
     "url": "https://leetcode.com/problems/toggle-light-bulbs/",
@@ -545,12 +552,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Count Good Arrays",
     "url": "https://leetcode.com/problems/count-good-arrays/",
-    "date": "2026-12-20",
-    "lang": "java"
-   },
-   {
-    "title": "Sum of Subarray Extremum Ratios III",
-    "url": "https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/",
     "date": "2026-12-20",
     "lang": "java"
    }
