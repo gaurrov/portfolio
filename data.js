@@ -1245,6 +1245,13 @@ window.PORTFOLIO_DATA = {
   "pullRequestsRecent": 20,
   "activity": [
    {
+    "text": "Pushed to gaurrov/portfolio",
+    "kind": "push",
+    "date": "2026-12-26",
+    "times": 1,
+    "url": "https://github.com/gaurrov/portfolio"
+   },
+   {
     "text": "Forked datazip-inc/olake-go",
     "kind": "fork",
     "date": "2026-12-24",
@@ -1334,13 +1341,6 @@ window.PORTFOLIO_DATA = {
     "date": "2026-12-15",
     "times": 1,
     "url": "https://github.com/darshi1337/apogee"
-   },
-   {
-    "text": "Commented on “[bug] Remote suggestion failure before context setup leaves the prompt spinner waiting” in darshi1337/apogee",
-    "kind": "comment",
-    "date": "2026-12-15",
-    "times": 1,
-    "url": "https://github.com/darshi1337/apogee"
    }
   ],
   "recentRepos": [
@@ -1349,7 +1349,7 @@ window.PORTFOLIO_DATA = {
     "url": "https://github.com/gaurrov/portfolio",
     "language": "JavaScript",
     "stars": 0,
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "description": ""
    },
    {
