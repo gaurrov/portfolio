@@ -6,9 +6,9 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 80404,
   "solved": {
-   "All": 770,
+   "All": 771,
    "Easy": 358,
-   "Medium": 349,
+   "Medium": 350,
    "Hard": 63
   },
   "totals": {
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2168,
    "Hard": 1005
   },
-  "streak": 259,
-  "activeDays": 324,
-  "submissionsLastYear": 1191,
+  "streak": 260,
+  "activeDays": 325,
+  "submissionsLastYear": 1192,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -344,6 +344,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-25": 1,
    "2026-12-26": 1,
    "2026-12-27": 1,
+   "2026-12-28": 1,
    "2025-12-30": 3
   },
   "contest": {
@@ -413,7 +414,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 673
+    "count": 674
    },
    {
     "name": "Python",
@@ -478,11 +479,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 87,
+    "progress": 90,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Minimum Lights to Illuminate a Road",
+    "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+    "date": "2026-12-28",
+    "lang": "java"
+   },
    {
     "title": "Traffic Signal Color",
     "url": "https://leetcode.com/problems/traffic-signal-color/",
@@ -546,12 +553,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Sum of Subarray Minimums",
     "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
-    "date": "2026-12-20",
-    "lang": "java"
-   },
-   {
-    "title": "Count Good Arrays",
-    "url": "https://leetcode.com/problems/count-good-arrays/",
     "date": "2026-12-20",
     "lang": "java"
    }
