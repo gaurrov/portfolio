@@ -6,10 +6,10 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 80238,
   "solved": {
-   "All": 771,
+   "All": 772,
    "Easy": 358,
    "Medium": 350,
-   "Hard": 63
+   "Hard": 64
   },
   "totals": {
    "All": 4157,
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2168,
    "Hard": 1006
   },
-  "streak": 260,
-  "activeDays": 325,
-  "submissionsLastYear": 1192,
+  "streak": 261,
+  "activeDays": 326,
+  "submissionsLastYear": 1193,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -345,6 +345,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-26": 1,
    "2026-12-27": 1,
    "2026-12-28": 1,
+   "2026-12-29": 1,
    "2025-12-30": 3
   },
   "contest": {
@@ -414,7 +415,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 674
+    "count": 675
    },
    {
     "name": "Python",
@@ -479,11 +480,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 90,
+    "progress": 93,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+    "date": "2026-12-29",
+    "lang": "java"
+   },
    {
     "title": "Minimum Lights to Illuminate a Road",
     "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
@@ -549,12 +556,6 @@ window.PORTFOLIO_DATA = {
     "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
     "date": "2026-12-20",
     "lang": "java"
-   },
-   {
-    "title": "Sum of Subarray Minimums",
-    "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
-    "date": "2026-12-20",
-    "lang": "java"
    }
   ]
  },
@@ -608,10 +609,10 @@ window.PORTFOLIO_DATA = {
    "2026-01-08": 1
   },
   "solvedByRating": {
-   "800": 27,
-   "900": 7,
+   "800": 30,
+   "900": 8,
    "1000": 8,
-   "1100": 4,
+   "1100": 5,
    "1200": 2,
    "1300": 1,
    "1400": 2,
