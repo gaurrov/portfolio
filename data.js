@@ -6,8 +6,8 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 80238,
   "solved": {
-   "All": 772,
-   "Easy": 358,
+   "All": 773,
+   "Easy": 359,
    "Medium": 350,
    "Hard": 64
   },
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2168,
    "Hard": 1006
   },
-  "streak": 261,
-  "activeDays": 326,
-  "submissionsLastYear": 1193,
+  "streak": 262,
+  "activeDays": 327,
+  "submissionsLastYear": 1194,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -346,6 +346,7 @@ window.PORTFOLIO_DATA = {
    "2026-12-27": 1,
    "2026-12-28": 1,
    "2026-12-29": 1,
+   "2026-12-30": 1,
    "2025-12-30": 3
   },
   "contest": {
@@ -415,7 +416,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 675
+    "count": 676
    },
    {
     "name": "Python",
@@ -480,11 +481,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 93,
+    "progress": 96,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Kth Distinct String in an Array",
+    "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+    "date": "2026-12-30",
+    "lang": "java"
+   },
    {
     "title": "Maximum Profit from Valid Topological Order in DAG",
     "url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
@@ -549,12 +556,6 @@ window.PORTFOLIO_DATA = {
     "title": "Check if an Original String Exists Given Two Encoded Strings",
     "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
     "date": "2026-12-21",
-    "lang": "java"
-   },
-   {
-    "title": "Sum of Subarray Ranges",
-    "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
-    "date": "2026-12-20",
     "lang": "java"
    }
   ]
