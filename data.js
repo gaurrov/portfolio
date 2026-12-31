@@ -6,8 +6,8 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 79732,
   "solved": {
-   "All": 773,
-   "Easy": 359,
+   "All": 774,
+   "Easy": 360,
    "Medium": 350,
    "Hard": 64
   },
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
    "Medium": 2168,
    "Hard": 1006
   },
-  "streak": 262,
-  "activeDays": 326,
-  "submissionsLastYear": 1191,
+  "streak": 263,
+  "activeDays": 327,
+  "submissionsLastYear": 1192,
   "calendar": {
    "2026-01-03": 9,
    "2026-01-06": 2,
@@ -346,7 +346,8 @@ window.PORTFOLIO_DATA = {
    "2026-12-27": 1,
    "2026-12-28": 1,
    "2026-12-29": 1,
-   "2026-12-30": 1
+   "2026-12-30": 1,
+   "2026-12-31": 1
   },
   "contest": {
    "rating": 1680,
@@ -415,7 +416,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 676
+    "count": 677
    },
    {
     "name": "Python",
@@ -431,6 +432,11 @@ window.PORTFOLIO_DATA = {
    }
   ],
   "badges": [
+   {
+    "name": "Dec LeetCoding Challenge",
+    "date": "2026-12-31",
+    "icon": "assets/lc-badges/dcc-2026-12.png"
+   },
    {
     "name": "Annual Badge 2026",
     "date": "2026-12-04",
@@ -480,11 +486,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Dec LeetCoding Challenge",
-    "progress": 96,
+    "progress": 100,
     "icon": "assets/lc-badges/dcc-2026-12.png"
    }
   ],
   "recent": [
+   {
+    "title": "Find Center of Star Graph",
+    "url": "https://leetcode.com/problems/find-center-of-star-graph/",
+    "date": "2026-12-31",
+    "lang": "java"
+   },
    {
     "title": "Kth Distinct String in an Array",
     "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
@@ -549,12 +561,6 @@ window.PORTFOLIO_DATA = {
     "title": "Minimum Deletions for At Most K Distinct Characters",
     "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
     "date": "2026-12-22",
-    "lang": "java"
-   },
-   {
-    "title": "Check if an Original String Exists Given Two Encoded Strings",
-    "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
-    "date": "2026-12-21",
     "lang": "java"
    }
   ]
