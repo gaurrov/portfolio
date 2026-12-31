@@ -870,7 +870,7 @@ window.PORTFOLIO_DATA = {
   "handle": "gaurrov",
   "url": "https://www.codechef.com/users/gaurrov",
   "solved": 224,
-  "rating": 1391
+  "rating": null
  },
  "github": {
   "handle": "gaurrov",
@@ -881,7 +881,7 @@ window.PORTFOLIO_DATA = {
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 714,
+  "contributionsLastYear": 719,
   "contributionLevels": {
    "2025-12-28": 0,
    "2026-01-04": 0,
