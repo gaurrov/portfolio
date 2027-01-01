@@ -6,8 +6,8 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 79523,
   "solved": {
-   "All": 774,
-   "Easy": 360,
+   "All": 775,
+   "Easy": 361,
    "Medium": 350,
    "Hard": 64
   },
@@ -17,10 +17,11 @@ window.PORTFOLIO_DATA = {
    "Medium": 2168,
    "Hard": 1006
   },
-  "streak": 263,
-  "activeDays": 327,
-  "submissionsLastYear": 1192,
+  "streak": 264,
+  "activeDays": 328,
+  "submissionsLastYear": 1193,
   "calendar": {
+   "2027-01-01": 1,
    "2026-01-03": 9,
    "2026-01-06": 2,
    "2026-01-07": 5,
@@ -416,7 +417,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 677
+    "count": 678
    },
    {
     "name": "Python",
@@ -483,8 +484,20 @@ window.PORTFOLIO_DATA = {
     "icon": "assets/lc-badges/lg2550.png"
    }
   ],
-  "upcomingBadges": [],
+  "upcomingBadges": [
+   {
+    "name": "Jan LeetCoding Challenge",
+    "progress": 3,
+    "icon": "assets/lc-badges/2027-01.png"
+   }
+  ],
   "recent": [
+   {
+    "title": "First Bad Version",
+    "url": "https://leetcode.com/problems/first-bad-version/",
+    "date": "2027-01-01",
+    "lang": "java"
+   },
    {
     "title": "Find Center of Star Graph",
     "url": "https://leetcode.com/problems/find-center-of-star-graph/",
@@ -549,12 +562,6 @@ window.PORTFOLIO_DATA = {
     "title": "Total Appeal of A String",
     "url": "https://leetcode.com/problems/total-appeal-of-a-string/",
     "date": "2026-12-23",
-    "lang": "java"
-   },
-   {
-    "title": "Minimum Deletions for At Most K Distinct Characters",
-    "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
-    "date": "2026-12-22",
     "lang": "java"
    }
   ]
