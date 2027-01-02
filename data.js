@@ -781,7 +781,7 @@ window.PORTFOLIO_DATA = {
   "rating": 978,
   "highest": 1004,
   "contests": 10,
-  "solved": 48,
+  "solved": 51,
   "history": [
    216,
    599,
