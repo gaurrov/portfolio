@@ -778,9 +778,9 @@ window.PORTFOLIO_DATA = {
  "atcoder": {
   "handle": "gaurrov",
   "url": "https://atcoder.jp/users/gaurrov",
-  "rating": 1004,
+  "rating": 978,
   "highest": 1004,
-  "contests": 9,
+  "contests": 10,
   "solved": 48,
   "history": [
    216,
@@ -791,7 +791,8 @@ window.PORTFOLIO_DATA = {
    971,
    993,
    965,
-   1004
+   1004,
+   978
   ],
   "contestHistory": [
    {
@@ -865,6 +866,14 @@ window.PORTFOLIO_DATA = {
     "old": 965,
     "rating": 1004,
     "url": "https://atcoder.jp/contests/abc490/standings"
+   },
+   {
+    "name": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
+    "date": "2027-01-02",
+    "rank": 3995,
+    "old": 1004,
+    "rating": 978,
+    "url": "https://atcoder.jp/contests/abc491/standings"
    }
   ]
  },
@@ -877,13 +886,13 @@ window.PORTFOLIO_DATA = {
  "github": {
   "handle": "gaurrov",
   "url": "https://github.com/gaurrov",
-  "publicRepos": 50,
+  "publicRepos": 51,
   "ownRepos": 33,
-  "forks": 17,
+  "forks": 18,
   "followers": 5,
   "stars": 6,
   "since": "2024",
-  "contributionsLastYear": 719,
+  "contributionsLastYear": 720,
   "contributionLevels": {
    "2025-12-28": 0,
    "2026-01-04": 0,
@@ -1255,10 +1264,31 @@ window.PORTFOLIO_DATA = {
    "2026-12-12": 1,
    "2026-12-19": 0,
    "2026-12-26": 1,
-   "2027-01-02": 0
+   "2027-01-02": 1
   },
   "pullRequestsRecent": 20,
   "activity": [
+   {
+    "text": "Forked Raizeo/AccordRail",
+    "kind": "fork",
+    "date": "2027-01-02",
+    "times": 1,
+    "url": "https://github.com/Raizeo/AccordRail"
+   },
+   {
+    "text": "Commented on “test(outbox): add deterministic fake-connector tests for LISTEN/NOTIFY channel validation, backoff, and shutdown” in Raizeo/AccordRail",
+    "kind": "comment",
+    "date": "2027-01-02",
+    "times": 1,
+    "url": "https://github.com/Raizeo/AccordRail"
+   },
+   {
+    "text": "Starred Raizeo/AccordRail",
+    "kind": "star",
+    "date": "2027-01-02",
+    "times": 1,
+    "url": "https://github.com/Raizeo/AccordRail"
+   },
    {
     "text": "Pushed to gaurrov/portfolio",
     "kind": "push",
@@ -1333,27 +1363,6 @@ window.PORTFOLIO_DATA = {
     "text": "Starred darshi1337/apogee",
     "kind": "star",
     "date": "2026-12-16",
-    "times": 1,
-    "url": "https://github.com/darshi1337/apogee"
-   },
-   {
-    "text": "Opened a pull request in darshi1337/apogee",
-    "kind": "pr",
-    "date": "2026-12-16",
-    "times": 1,
-    "url": "https://github.com/darshi1337/apogee"
-   },
-   {
-    "text": "Commented on “[enhancement] Timestamped answers, link hover summaries, auto-summarize, run status events” in darshi1337/apogee",
-    "kind": "comment",
-    "date": "2026-12-16",
-    "times": 1,
-    "url": "https://github.com/darshi1337/apogee"
-   },
-   {
-    "text": "Forked darshi1337/apogee",
-    "kind": "fork",
-    "date": "2026-12-15",
     "times": 1,
     "url": "https://github.com/darshi1337/apogee"
    }
