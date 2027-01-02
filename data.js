@@ -6,23 +6,23 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 79032,
   "solved": {
-   "All": 776,
-   "Easy": 362,
-   "Medium": 350,
+   "All": 779,
+   "Easy": 363,
+   "Medium": 352,
    "Hard": 64
   },
   "totals": {
-   "All": 4157,
-   "Easy": 983,
-   "Medium": 2168,
-   "Hard": 1006
+   "All": 4161,
+   "Easy": 984,
+   "Medium": 2170,
+   "Hard": 1007
   },
   "streak": 265,
   "activeDays": 329,
-  "submissionsLastYear": 1194,
+  "submissionsLastYear": 1198,
   "calendar": {
    "2027-01-01": 1,
-   "2027-01-02": 1,
+   "2027-01-02": 5,
    "2026-01-03": 9,
    "2026-01-06": 2,
    "2026-01-07": 5,
@@ -418,7 +418,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 679
+    "count": 682
    },
    {
     "name": "Python",
@@ -494,6 +494,24 @@ window.PORTFOLIO_DATA = {
   ],
   "recent": [
    {
+    "title": "Maximum Power Value",
+    "url": "https://leetcode.com/problems/maximum-power-value/",
+    "date": "2027-01-02",
+    "lang": "java"
+   },
+   {
+    "title": "Longest Valid Subarray With Missing Average",
+    "url": "https://leetcode.com/problems/longest-valid-subarray-with-missing-average/",
+    "date": "2027-01-02",
+    "lang": "java"
+   },
+   {
+    "title": "Sum of Integer Scores",
+    "url": "https://leetcode.com/problems/sum-of-integer-scores/",
+    "date": "2027-01-02",
+    "lang": "java"
+   },
+   {
     "title": "Second Largest Digit in a String",
     "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
     "date": "2027-01-02",
@@ -545,24 +563,6 @@ window.PORTFOLIO_DATA = {
     "title": "Bulb Switcher II",
     "url": "https://leetcode.com/problems/bulb-switcher-ii/",
     "date": "2026-12-25",
-    "lang": "java"
-   },
-   {
-    "title": "Bulb Switcher",
-    "url": "https://leetcode.com/problems/bulb-switcher/",
-    "date": "2026-12-24",
-    "lang": "java"
-   },
-   {
-    "title": "Merge Sorted Array",
-    "url": "https://leetcode.com/problems/merge-sorted-array/",
-    "date": "2026-12-23",
-    "lang": "java"
-   },
-   {
-    "title": "Snakes and Ladders",
-    "url": "https://leetcode.com/problems/snakes-and-ladders/",
-    "date": "2026-12-23",
     "lang": "java"
    }
   ]
