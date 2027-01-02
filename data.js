@@ -6,8 +6,8 @@ window.PORTFOLIO_DATA = {
   "url": "https://leetcode.com/u/Gaurrov/",
   "ranking": 79284,
   "solved": {
-   "All": 775,
-   "Easy": 361,
+   "All": 776,
+   "Easy": 362,
    "Medium": 350,
    "Hard": 64
   },
@@ -17,11 +17,12 @@ window.PORTFOLIO_DATA = {
    "Medium": 2168,
    "Hard": 1006
   },
-  "streak": 264,
-  "activeDays": 328,
-  "submissionsLastYear": 1193,
+  "streak": 265,
+  "activeDays": 329,
+  "submissionsLastYear": 1194,
   "calendar": {
    "2027-01-01": 1,
+   "2027-01-02": 1,
    "2026-01-03": 9,
    "2026-01-06": 2,
    "2026-01-07": 5,
@@ -417,7 +418,7 @@ window.PORTFOLIO_DATA = {
   "languages": [
    {
     "name": "Java",
-    "count": 678
+    "count": 679
    },
    {
     "name": "Python",
@@ -487,11 +488,17 @@ window.PORTFOLIO_DATA = {
   "upcomingBadges": [
    {
     "name": "Jan LeetCoding Challenge",
-    "progress": 3,
+    "progress": 6,
     "icon": "assets/lc-badges/2027-01.png"
    }
   ],
   "recent": [
+   {
+    "title": "Second Largest Digit in a String",
+    "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+    "date": "2027-01-02",
+    "lang": "java"
+   },
    {
     "title": "First Bad Version",
     "url": "https://leetcode.com/problems/first-bad-version/",
@@ -555,12 +562,6 @@ window.PORTFOLIO_DATA = {
    {
     "title": "Snakes and Ladders",
     "url": "https://leetcode.com/problems/snakes-and-ladders/",
-    "date": "2026-12-23",
-    "lang": "java"
-   },
-   {
-    "title": "Total Appeal of A String",
-    "url": "https://leetcode.com/problems/total-appeal-of-a-string/",
     "date": "2026-12-23",
     "lang": "java"
    }
